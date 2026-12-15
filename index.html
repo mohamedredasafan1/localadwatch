@@ -3,85 +3,288 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Local Ad Watch: who's advertising in your market this week</title>
-<meta name="description" content="Weekly lists of local businesses that run Google and Meta ads, with what changed and what their website is missing. For agencies.">
+<title>Local Ad Watch: which local businesses are paying for Google ads</title>
+<meta name="description" content="Weekly lists of local businesses running Google ads in your city and trade, with ad counts, start dates and what their website is missing. For marketing agencies.">
+<meta property="og:title" content="Local Ad Watch">
+<meta property="og:description" content="See which local businesses are paying for Google ads in your market, every week.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231f4fd8'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-  :root { --ink:#14181f; --muted:#5b6472; --line:#e3e6eb; --bg:#fbfbfa; --accent:#0b6e4f; --accent-soft:#e6f2ed; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:17px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
-  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
-  header { padding:22px 0; border-bottom:1px solid var(--line); }
-  .brand { font-weight:700; letter-spacing:-.01em; }
-  .brand span { color:var(--accent); }
-  .hero { padding:64px 0 40px; }
-  h1 { font-size:clamp(30px,5vw,46px); line-height:1.12; letter-spacing:-.02em; margin:0 0 18px; max-width:760px; }
-  .lede { font-size:19px; color:var(--muted); max-width:640px; margin:0 0 28px; }
-  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:13px 22px; border-radius:8px; font-weight:600; }
-  .cta.secondary { background:transparent; color:var(--accent); border:1px solid var(--accent); margin-left:10px; }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:44px 0 8px; }
-  .stat { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; }
-  .stat b { display:block; font-size:30px; letter-spacing:-.02em; }
-  .stat small { color:var(--muted); }
-  .note { color:var(--muted); font-size:14px; }
-  section { padding:44px 0; border-top:1px solid var(--line); }
-  h2 { font-size:26px; letter-spacing:-.01em; margin:0 0 18px; }
-  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; font-size:15px; }
-  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
-  th { background:#f3f4f6; font-weight:600; }
-  .tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:5px; padding:1px 7px; font-size:13px; }
-  .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
-  .plan { background:#fff; border:1px solid var(--line); border-radius:10px; padding:22px; }
-  .plan .price { font-size:30px; font-weight:700; margin:6px 0 10px; }
-  .plan ul { padding-left:18px; margin:0; color:var(--muted); }
-  footer { padding:36px 0 60px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+:root {
+  --ink:#18202f; --muted:#5b6576; --paper:#ffffff; --band:#f1f4f8; --line:#dce2ea;
+  --blue:#1f4fd8; --blue-d:#173ca6; --red:#d9304f; --mark:#fff1a8;
+  --h0:#eef2fb; --h1:#d7e1f8; --h2:#aebff0; --h3:#6f8be3; --h4:#1f4fd8;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none!important; transition:none!important; } }
+body { margin:0; font-family:"Schibsted Grotesk",system-ui,sans-serif; font-size:17px; line-height:1.55; color:var(--ink); background:var(--paper); }
+.rx, .tbl td span.rx { display:inline-block; background:currentColor; border-radius:3px; height:.8em; vertical-align:-.05em; opacity:.8; }
+a { color:var(--blue); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--blue); outline-offset:3px; border-radius:4px; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 28px; }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+
+/* header */
+.top { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; letter-spacing:-.01em; color:var(--ink); text-decoration:none; }
+.brand svg { width:28px; height:28px; }
+.top nav { display:flex; align-items:center; gap:26px; font-size:15px; }
+.top nav a { color:var(--ink); text-decoration:none; }
+.top nav a:hover { color:var(--blue); }
+.btn { display:inline-block; font:600 16px/1 "Schibsted Grotesk",sans-serif; padding:15px 22px; border-radius:8px; text-decoration:none; background:var(--blue); color:#fff; border:2px solid var(--blue); }
+.btn:hover { background:var(--blue-d); border-color:var(--blue-d); }
+.btn.ghost { background:transparent; color:var(--blue); }
+.btn.ghost:hover { background:var(--h0); }
+.top .btn { padding:11px 16px; font-size:15px; color:#fff; }
+
+/* hero */
+.hero { display:grid; grid-template-columns: 1.02fr 1fr; gap:56px; align-items:center; padding:52px 0 84px; }
+h1 { font-size:clamp(38px,5.2vw,62px); line-height:1.02; letter-spacing:-.035em; font-weight:800; margin:0 0 22px; }
+.lede { font-size:20px; color:var(--muted); max-width:34em; margin:0 0 30px; }
+.ctas { display:flex; flex-wrap:wrap; gap:12px; }
+.fine { font-size:14px; color:var(--muted); margin:18px 0 0; }
+
+.serp { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 22px 8px; box-shadow:0 30px 60px -30px rgba(24,32,47,.35); position:relative; }
+.q { display:flex; align-items:center; gap:10px; border:1px solid var(--line); border-radius:24px; padding:10px 16px; font-size:15px; margin-bottom:16px; }
+.q svg { width:16px; height:16px; flex:none; }
+.serp > ul { list-style:none; margin:0; padding:0; }
+.ad { padding:12px 0 16px; border-top:1px solid var(--band); }
+.ad:first-child { border-top:0; }
+.ad p { margin:0; }
+.ad-top { display:flex; gap:8px; align-items:center; font-size:13px; color:var(--muted); }
+.sp { font-weight:700; color:var(--ink); }
+.ad-title { font-size:18px; color:#1a0dab; margin:3px 0 2px!important; line-height:1.3; }
+.ad-desc { font-size:14px; color:var(--muted); }
+.notes { list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 0; padding:0; }
+.notes li { font-size:13px; font-weight:600; color:var(--red); border:1.5px solid var(--red); border-radius:5px; padding:2px 8px; background:#fff; }
+.notes li:first-child { background:var(--mark); border-color:var(--mark); color:var(--ink); }
+.serp-cap { font-size:13px; color:var(--muted); margin:10px 2px 0; }
+
+/* sections */
+section { padding:88px 0; }
+.band { background:var(--band); }
+h2 { font-size:clamp(28px,3.4vw,40px); line-height:1.1; letter-spacing:-.025em; font-weight:800; margin:0 0 14px; max-width:20em; }
+.intro { color:var(--muted); font-size:18px; max-width:40em; margin:0 0 40px; }
+
+/* heatmap */
+.heat { width:100%; border-collapse:separate; border-spacing:6px; table-layout:fixed; margin:0 -6px; }
+.heat th { font-weight:600; font-size:15px; text-align:left; padding:4px 8px; }
+.heat th[scope=row] { width:18%; }
+.heat td { border-radius:10px; padding:16px 16px 14px; vertical-align:top; }
+.heat td b { display:block; font-size:30px; font-weight:800; letter-spacing:-.02em; line-height:1.05; }
+.heat td span { display:block; font-size:13px; }
+.heat td .ct { margin-top:8px; opacity:.85; }
+.h0 { background:var(--h0); } .h1 { background:var(--h1); } .h2 { background:var(--h2); }
+.h3 { background:var(--h3); color:#fff; } .h4 { background:var(--h4); color:#fff; }
+.legend { display:flex; align-items:center; gap:10px; font-size:13px; color:var(--muted); margin-top:18px; flex-wrap:wrap; }
+.legend i { display:inline-block; width:26px; height:12px; border-radius:3px; }
+
+/* sample table */
+.tbl { overflow-x:auto; border:1px solid var(--line); border-radius:12px; }
+.tbl table { width:100%; border-collapse:collapse; min-width:760px; font-size:15px; }
+.tbl th { text-align:left; font-weight:600; font-size:14px; color:var(--muted); padding:14px 16px; border-bottom:1px solid var(--line); background:#fafbfd; }
+.tbl td { padding:14px 16px; border-bottom:1px solid var(--band); vertical-align:top; }
+.tbl tr:last-child td { border-bottom:0; }
+.tbl td span { display:block; color:var(--muted); font-size:13px; }
+.tbl td.num { font-weight:700; font-size:18px; }
+.tbl i { font-style:normal; display:inline-block; font-size:13px; color:var(--red); border:1px solid #f1b9c4; border-radius:4px; padding:1px 7px; margin:0 4px 4px 0; }
+.cap { font-size:14px; color:var(--muted); margin-top:14px; }
+
+/* steps */
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:40px; counter-reset:s; list-style:none; padding:0; margin:0; }
+.steps li { counter-increment:s; border-top:3px solid var(--ink); padding-top:18px; }
+.steps li::before { content:counter(s); display:block; font-weight:800; font-size:44px; line-height:1; color:var(--blue); margin-bottom:12px; }
+.steps h3, .uses h3 { font-size:20px; margin:0 0 6px; letter-spacing:-.01em; }
+.steps p, .uses p { margin:0; color:var(--muted); }
+
+.uses { display:grid; grid-template-columns:repeat(3,1fr); gap:20px 40px; }
+
+/* pricing */
+.plans { display:grid; grid-template-columns:1fr 1fr 1.15fr; gap:18px; align-items:stretch; }
+.plan { border:1px solid var(--line); border-radius:12px; padding:26px; background:#fff; display:flex; flex-direction:column; }
+.plan.main { border:2px solid var(--blue); }
+.plan h3 { margin:0; font-size:18px; }
+.price { font-size:44px; font-weight:800; letter-spacing:-.03em; margin:10px 0 4px; }
+.price small { font-size:17px; font-weight:500; color:var(--muted); letter-spacing:0; }
+.plan p.for { margin:0 0 16px; color:var(--muted); font-size:15px; }
+.plan ul { margin:0 0 22px; padding-left:18px; }
+.plan li { margin:4px 0; }
+.plan .btn { margin-top:auto; text-align:center; }
+.pay { font-size:14px; color:var(--muted); margin-top:18px; }
+
+/* faq */
+.faq { max-width:780px; }
+details { border-bottom:1px solid var(--line); padding:18px 0; }
+summary { cursor:pointer; font-weight:600; font-size:18px; list-style:none; display:flex; justify-content:space-between; gap:20px; }
+summary::-webkit-details-marker { display:none; }
+summary::after { content:"+"; font-weight:400; font-size:24px; line-height:1; color:var(--blue); transition:transform .15s; }
+details[open] summary::after { transform:rotate(45deg); }
+details p { color:var(--muted); margin:10px 0 0; max-width:44em; }
+
+/* closing */
+.close { background:var(--ink); color:#fff; border-radius:18px; padding:56px; display:grid; grid-template-columns:1.4fr 1fr; gap:40px; align-items:center; }
+.close h2 { color:#fff; margin:0 0 10px; }
+.close p { color:#c4ccda; margin:0; }
+.close .btn { background:#fff; color:var(--ink); border-color:#fff; justify-self:start; }
+.close .btn:hover { background:var(--h1); border-color:var(--h1); }
+footer { padding:40px 0 56px; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+
+@media (max-width: 900px) {
+  .hero, .close { grid-template-columns:1fr; }
+  .hero { gap:40px; padding-top:28px; }
+  .steps, .uses, .plans { grid-template-columns:1fr; }
+  .top nav a:not(.btn) { display:none; }
+  .close { padding:36px 26px; }
+  .heat { font-size:14px; }
+  .heat td b { font-size:22px; }
+  .heat td .ct { display:none; }
+}
+@media (max-width: 560px) {
+  .wrap { padding:0 18px; }
+  section { padding:64px 0; }
+  .heat td { padding:10px 8px; }
+  .heat td span { font-size:11px; }
+  .heat th { font-size:12px; padding:2px 4px; }
+}
 </style>
 </head>
 <body>
-<header><div class="wrap brand">Local Ad <span>Watch</span></div></header>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#1f4fd8"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".55"/><circle cx="16" cy="16" r="4" fill="#fff"/></svg>
+      Local Ad Watch
+    </a>
+    <nav aria-label="Main">
+      <a href="#market">Texas data</a>
+      <a href="#sample">Sample</a>
+      <a href="#pricing">Pricing</a>
+      <a class="btn" href="mailto:mo@localadwatch.app?subject=Free%20sample&body=City%3A%20%0ATrade%3A%20">Get a free sample</a>
+    </nav>
+  </header>
 
-<main class="wrap">
+  <main>
   <div class="hero">
-    <h1>Know which local businesses are paying for ads, and what changed this week.</h1>
-    <p class="lede">Every Monday, a list of HVAC, plumbing, roofing and dental businesses in Houston, Dallas-Fort Worth, Austin and San Antonio that ran Google ads in the last 30 days, who started or stopped, and what their website is missing. Built for agencies that sell ads, SEO and websites.</p>
-    <a class="cta" href="mailto:mo@localadwatch.app?subject=Free%20sample">Get 10 free leads for your city</a>
-    <a class="cta secondary" href="#pricing">See pricing</a>
-
-    <div class="stats">
-      <div class="stat"><b>6,752</b><small>business websites checked</small></div>
-      <div class="stat"><b>1,826</b><small>ran Google ads in the last 30 days</small></div>
-      <div class="stat"><b>463</b><small>advertisers whose call tracking only shows up inside Google Tag Manager</small></div>
-      <div class="stat"><b>1,077</b><small>advertisers with no call tracking found on their site or in Tag Manager</small></div>
+    <div>
+      <h1>See which local businesses are paying for Google ads in your market.</h1>
+      <p class="lede">Every Monday you get a list of the HVAC, plumbing, roofing and dental businesses in your city that ran Google ads in the last 30 days: how many ads, since when, who runs the account, and what their website is missing.</p>
+      <div class="ctas">
+        <a class="btn" href="mailto:mo@localadwatch.app?subject=Free%20sample&body=City%3A%20%0ATrade%3A%20">Email me 10 free leads</a>
+        <a class="btn ghost" href="#sample">See what a lead looks like</a>
+      </div>
+      <p class="fine">Built for agencies that sell ads, SEO, websites and call tracking to local businesses.</p>
     </div>
-    <p class="note">Snapshot of 15 December 2026. Sources: Google Ads Transparency Center and each business's public website.</p>
+    <figure class="serp" aria-label="Example: Google search results annotated with Local Ad Watch data">
+      <div class="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="#5b6576" stroke-width="2.5"/><path d="M15.5 15.5 22 22" stroke="#5b6576" stroke-width="2.5" stroke-linecap="round"/></svg>ac repair houston</div>
+      <ul>
+      <li class="ad">
+        <p class="ad-top"><span class="sp">Sponsored</span><span class="ad-url">cal••••.com</span></p>
+        <p class="ad-title">Mr. <span class="rx" style="width:4.40em" role="img" aria-label="name hidden"></span> Heating &amp; Air | AC repair in Houston</p>
+        <p class="ad-desc">Same-day service. Licensed technicians. Call now for a free estimate.</p>
+        <ul class="notes"><li>28 ads in the last 30 days</li><li>since Oct 2024</li><li>no call tracking found</li></ul>
+      </li>
+      <li class="ad">
+        <p class="ad-top"><span class="sp">Sponsored</span><span class="ad-url">nic••••.com</span></p>
+        <p class="ad-title"><span class="rx" style="width:3.30em" role="img" aria-label="name hidden"></span> Plumbing &amp; Air Conditioning | AC repair in Houston</p>
+        <p class="ad-desc">Same-day service. Licensed technicians. Call now for a free estimate.</p>
+        <ul class="notes"><li>22 ads in the last 30 days</li><li>since Jun 2024</li></ul>
+      </li>
+      <li class="ad">
+        <p class="ad-top"><span class="sp">Sponsored</span><span class="ad-url">dav••••.com</span></p>
+        <p class="ad-title"><span class="rx" style="width:2.75em" role="img" aria-label="name hidden"></span> Air Conditioning &amp; Heating | AC repair in Tomball</p>
+        <p class="ad-desc">Same-day service. Licensed technicians. Call now for a free estimate.</p>
+        <ul class="notes"><li>21 ads in the last 30 days</li><li>since Jun 2022</li></ul>
+      </li>
+      </ul>
+      <figcaption class="serp-cap">Real Houston HVAC advertisers from our 15 December snapshot. Names hidden here, shown in full in your list.</figcaption>
+    </figure>
   </div>
+  </main>
+</div>
 
-  <section>
-    <h2>What one row looks like</h2>
-    <table>
-      <tr><th>Business</th><th>Google ads, last 30 days</th><th>Advertising since</th><th>Ads account</th><th>Website gaps</th></tr>
-      <tr><td>Spx Cooling Technologies</td><td>34</td><td>2024-10-10</td><td>self-run</td><td>no call tracking found, no chat found, no booking tool seen</td></tr><tr><td>Mr. Reliable Heating &amp; Air</td><td>28</td><td>2024-10-28</td><td>self-run</td><td>no call tracking found, no chat found</td></tr><tr><td>Nick&#x27;s Plumbing &amp; Air Conditioning</td><td>22</td><td>2024-06-06</td><td>other account</td><td>no call tracking found, no chat found</td></tr><tr><td>Davis Air Conditioning &amp; Heating</td><td>21</td><td>2022-06-30</td><td>agency-run</td><td>no call tracking found, no chat found</td></tr>
+<section class="band" id="market">
+  <div class="wrap">
+    <h2>Who is advertising in Texas right now</h2>
+    <p class="intro">We checked 6,752 local business websites and looked each one up in Google's public ad library. 1,826 ran Google ads in the last 30 days, and 1,077 of those have no call tracking we could find. Darker squares mean a bigger share of the trade is advertising.</p>
+    <table class="heat">
+      <tr><th scope="col"><span class="sr">Metro</span></th><th scope="col">HVAC</th><th scope="col">Plumbing</th><th scope="col">Roofing</th><th scope="col">Dental</th></tr><tr><th scope="row">Houston</th><td class="h2"><b>53</b><span>of 263 checked</span><span class="ct">27 with no call tracking found</span></td><td class="h1"><b>49</b><span>of 403 checked</span><span class="ct">28 with no call tracking found</span></td><td class="h1"><b>46</b><span>of 344 checked</span><span class="ct">32 with no call tracking found</span></td><td class="h4"><b>439</b><span>of 1,314 checked</span><span class="ct">262 with no call tracking found</span></td></tr><tr><th scope="row">Dallas-Fort Worth</th><td class="h3"><b>76</b><span>of 274 checked</span><span class="ct">50 with no call tracking found</span></td><td class="h2"><b>74</b><span>of 386 checked</span><span class="ct">53 with no call tracking found</span></td><td class="h1"><b>86</b><span>of 635 checked</span><span class="ct">49 with no call tracking found</span></td><td class="h3"><b>524</b><span>of 1,677 checked</span><span class="ct">299 with no call tracking found</span></td></tr><tr><th scope="row">Austin</th><td class="h4"><b>35</b><span>of 97 checked</span><span class="ct">25 with no call tracking found</span></td><td class="h3"><b>18</b><span>of 72 checked</span><span class="ct">11 with no call tracking found</span></td><td class="h2"><b>30</b><span>of 135 checked</span><span class="ct">17 with no call tracking found</span></td><td class="h4"><b>194</b><span>of 470 checked</span><span class="ct">110 with no call tracking found</span></td></tr><tr><th scope="row">San Antonio</th><td class="h4"><b>27</b><span>of 80 checked</span><span class="ct">15 with no call tracking found</span></td><td class="h2"><b>20</b><span>of 84 checked</span><span class="ct">13 with no call tracking found</span></td><td class="h2"><b>25</b><span>of 117 checked</span><span class="ct">16 with no call tracking found</span></td><td class="h3"><b>130</b><span>of 401 checked</span><span class="ct">70 with no call tracking found</span></td></tr>
     </table>
-    <p class="note">Advertiser names come from Google's verified advertiser records. We collect business information only, never personal data.</p>
-  </section>
+    <div class="legend" aria-hidden="true">Share of checked businesses advertising: <i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i> higher</div>
+  </div>
+</section>
 
-  <section>
-    <h2>Why agencies use it</h2>
-    <p><span class="tag">Budget</span> A business that already pays for ads has a marketing budget.</p>
-    <p><span class="tag">Timing</span> One that just started or stopped advertising is deciding something now.</p>
-    <p><span class="tag">Angle</span> "You run 40 ads but calls aren't tracked" opens a better conversation than "do you need marketing?".</p>
-  </section>
-
-  <section id="pricing">
-    <h2>Pricing</h2>
-    <div class="plans">
-      <div class="plan"><strong>Sample</strong><div class="price">Free</div><ul><li>10 advertisers in your trade and city</li><li>Delivered by email</li></ul></div>
-      <div class="plan"><strong>Lead pack</strong><div class="price">$49</div><ul><li>Every advertiser for 1 trade in 1 metro</li><li>$149 for 3 metros</li><li>CSV or Google Sheet</li></ul></div>
-      <div class="plan"><strong>Weekly Signals</strong><div class="price">$149<small>/mo</small></div><ul><li>1 trade, 3 metros, every Monday</li><li>Started, stopped and scaled-up flags</li><li>$299/mo for 5 trades and 10 metros</li></ul></div>
+<section id="sample">
+  <div class="wrap">
+    <h2>What you get for every business</h2>
+    <p class="intro">Each row comes from Google's ad library and the business's own website, checked that week. You also get the website, phone number and any public business email.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th scope="col">Business</th><th scope="col">Google ads, last 30 days</th><th scope="col">First ad seen</th><th scope="col">Ads run from</th><th scope="col">Missing from their website</th></tr></thead>
+        <tbody><tr><td><b>Mr. <span class="rx" style="width:4.40em" role="img" aria-label="name hidden"></span> Heating &amp; Air</b><span>Houston</span></td><td class="num">28</td><td>Oct 2024</td><td>Their own account</td><td><i>No call tracking</i><i>No chat</i></td></tr><tr><td><b><span class="rx" style="width:3.30em" role="img" aria-label="name hidden"></span> Plumbing &amp; Air Conditioning</b><span>Houston</span></td><td class="num">22</td><td>Jun 2024</td><td>Another company's account</td><td><i>No call tracking</i><i>No chat</i></td></tr><tr><td><b><span class="rx" style="width:2.75em" role="img" aria-label="name hidden"></span> Air Conditioning &amp; Heating</b><span>Tomball</span></td><td class="num">21</td><td>Jun 2022</td><td>An agency's account</td><td><i>No call tracking</i><i>No chat</i></td></tr><tr><td><b><span class="rx" style="width:3.30em" role="img" aria-label="name hidden"></span> Dental</b><span>Grand Prairie</span></td><td class="num">40+</td><td>Mar 2024</td><td>Their own account</td><td><i>No call tracking</i><i>No chat</i><i>No online booking</i></td></tr><tr><td><b><span class="rx" style="width:4.40em" role="img" aria-label="name hidden"></span> Orthodontics</b><span>Plano</span></td><td class="num">40+</td><td>Aug 2024</td><td>Their own account</td><td><i>No call tracking</i><i>No chat</i><i>No online booking</i></td></tr><tr><td><b><span class="rx" style="width:2.75em" role="img" aria-label="name hidden"></span> Orthodontist</b><span>Allen</span></td><td class="num">28</td><td>Sep 2024</td><td>Another company's account</td><td><i>No call tracking</i><i>No chat</i><i>No online booking</i></td></tr></tbody>
+      </table>
     </div>
-    <p class="note">Pay by card or US bank transfer through Payoneer, or in USDC/USDT. Cancel anytime.</p>
-  </section>
-</main>
+    <p class="cap">"40+" means at least 40 ads. Names are hidden on this page only.</p>
+  </div>
+</section>
 
-<footer class="wrap">Local Ad Watch · mo@localadwatch.app<br>Data comes from public sources and may contain errors. Not affiliated with Google or Meta.</footer>
+<section class="band">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="intro">No logins, no browser extension, nothing to install. The list arrives as a spreadsheet.</p>
+    <ol class="steps">
+      <li><h3>We find the businesses</h3><p>Every business in your trade and metro with a website, from an open business directory.</p></li>
+      <li><h3>We check their ads and sites</h3><p>Each one is looked up in Google's ad library, and its website is checked for call tracking, chat and booking tools.</p></li>
+      <li><h3>You get the list on Monday</h3><p>Who is advertising, who started and who stopped since last week, as a CSV or Google Sheet.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why agencies use it</h2>
+    <div class="uses">
+      <div><h3>They already have a budget</h3><p>A business paying for ads is already spending on marketing. You don't have to convince them it's worth it.</p></div>
+      <div><h3>Timing you can act on</h3><p>A business that started or stopped advertising this week is making a decision right now.</p></div>
+      <div><h3>A better first message</h3><p>"You run 28 ads but calls aren't tracked" opens a real conversation. "Do you need marketing?" doesn't.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="intro">Start with a free sample for your city. Pay only if the list is useful.</p>
+    <div class="plans">
+      <div class="plan"><h3>Sample</h3><div class="price">Free</div><p class="for">To see the data first</p><ul><li>10 advertisers in your trade and city</li><li>Sent by email within a day</li></ul><a class="btn ghost" href="mailto:mo@localadwatch.app?subject=Free%20sample&body=City%3A%20%0ATrade%3A%20">Get the sample</a></div>
+      <div class="plan"><h3>Lead pack</h3><div class="price">$49</div><p class="for">One trade, one metro, one time</p><ul><li>Every advertiser we found</li><li>$149 for three metros</li><li>CSV or Google Sheet</li></ul><a class="btn ghost" href="mailto:mo@localadwatch.app?subject=Lead%20pack&body=City%3A%20%0ATrade%3A%20">Order a pack</a></div>
+      <div class="plan main"><h3>Weekly Signals</h3><div class="price">$149<small> a month</small></div><p class="for">For agencies prospecting every week</p><ul><li>One trade in three metros, every Monday</li><li>Started, stopped and scaled-up flags</li><li>$299 a month for 5 trades and 10 metros</li><li>Cancel anytime</li></ul><a class="btn" href="mailto:mo@localadwatch.app?subject=Weekly%20Signals&body=City%3A%20%0ATrade%3A%20">Start Weekly Signals</a></div>
+    </div>
+    <p class="pay">Pay by card or US bank transfer through Payoneer, or in USDC or USDT. Need a city outside Texas? Ask, and we'll check it.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap"><div class="faq">
+    <h2>Questions</h2>
+    <details><summary>Where does the data come from?</summary><p>Google's public Ads Transparency Center, which lists every ad a verified advertiser runs, and each business's own public website. Nothing comes from logins or private sources.</p></details>
+    <details><summary>Which cities and trades do you cover?</summary><p>Today: Houston, Dallas-Fort Worth, Austin and San Antonio, for HVAC, plumbing, roofing and dental. Other US metros and trades can be added on request, usually within a week.</p></details>
+    <details><summary>How accurate is "no call tracking found"?</summary><p>We check the website and its Google Tag Manager setup for the common call tracking tools. A business can still track calls in ways a website doesn't show, so treat it as a strong hint, not a fact.</p></details>
+    <details><summary>Do you include personal contact details?</summary><p>No. Only business information: name, website, business phone and public business emails such as info@.</p></details>
+    <details><summary>How do I pay, and can I cancel?</summary><p>We send a Payoneer payment link (card or US bank transfer) or a USDC/USDT address. Weekly Signals is month to month: reply "cancel" and the next Monday is the last one.</p></details>
+  </div></div>
+</section>
+
+<div class="wrap">
+  <div class="close">
+    <div><h2>Get 10 advertisers in your city, free</h2><p>Tell us your city and trade. We'll email the list within a day.</p></div>
+    <a class="btn" href="mailto:mo@localadwatch.app?subject=Free%20sample&body=City%3A%20%0ATrade%3A%20">Email me the sample</a>
+  </div>
+  <footer>
+    <span>Local Ad Watch, <a href="mailto:mo@localadwatch.app">mo@localadwatch.app</a></span>
+    <span>Data from public sources and may contain errors. Not affiliated with Google.</span>
+  </footer>
+</div>
 </body>
 </html>
