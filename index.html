@@ -1,449 +1,287 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Local Ad Watch | Texas Google ad research for agencies</title>
-<meta name="description" content="Find Texas businesses in your open markets with recent Google ad activity. Request a sample with dated ads and mobile homepage observations.">
-<meta property="og:title" content="Local Ad Watch">
-<meta property="og:description" content="1,826 Texas businesses with Google ad activity in our December 15 snapshot.">
-<meta name="theme-color" content="#070b18">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070b18'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%235b8cff' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%237dd3fc'/%3E%3C/svg%3E">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local Ad Watch | Texas Google Ads research for agencies</title>
+<meta name="description" content="See what Texas businesses advertise and what a customer sees on mobile. Explore four metros and request up to three free prospect briefs for your agency.">
+<link rel="canonical" href="https://localadwatch.app/">
+<meta name="theme-color" content="#fbf9f1"><meta property="og:title" content="Local Ad Watch · Texas field guide">
+<meta property="og:description" content="1,826 advertisers. Four Texas metros. See a sample brief for roofers, HVAC companies, plumbers and dental practices.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://localadwatch.app/">
+<meta property="og:image" content="https://localadwatch.app/press/austin.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23112843'/%3E%3Cpath fill='%23ff733a' d='M20 4L24 16L36 16L26 23L30 35L20 27L10 35L14 23L4 16L16 16Z'/%3E%3C/svg%3E">
+<link rel=preload href="press/fraunces.woff2" as=font type="font/woff2" crossorigin>
+<link rel=preload href="press/dm-sans.woff2" as=font type="font/woff2" crossorigin>
 <style>
-:root {
-  --bg:#070b18; --bg2:#0b1124; --panel:#0f1730; --panel2:#131d3a; --line:rgba(148,170,230,.14); --line2:rgba(148,170,230,.24);
-  --text:#e8edfb; --muted:#93a0c2; --dim:#64708f; --blue:#5b8cff; --blue2:#3d6bff; --cyan:#7dd3fc; --green:#34d399; --red:#fb7185;
-  --paper:#f6f8fc; --ink:#0d1328; --ink-m:#55607a; --pline:#e1e6f0;
+@font-face{font-family:Field;src:url(press/fraunces.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Sans;src:url(press/dm-sans.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--ink:#112943;--red:#bc3c12;--sun:#f45c22;--paper:#fbf9f1;--rule:#b7b8b1;--quiet:#46586b;--serif:Field,Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.54 Sans,Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}a{color:inherit;text-underline-offset:4px}
+a,button{touch-action:manipulation}button,summary,select{cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #327cc7;outline-offset:4px}
+button{background:none;border:0;padding:0}h1,h2,h3,p,blockquote,figure,ul{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3,.brand,blockquote{font-family:var(--serif);font-weight:520;line-height:1.06;letter-spacing:-.049em}
+h2{font-size:clamp(36px,4.2vw,60px)}h3{font-size:26px;letter-spacing:-.034em}
+.wrap{width:min(1180px,90%);margin-inline:auto}
+.skip{position:absolute;top:-80px;background:white;padding:10px;z-index:2}.skip:focus{top:0}
+header .wrap,.brand,nav,.actions,.row,.btn,.tabs,.cities,footer .wrap,.section-head,.cap,.modes{display:flex;align-items:center}
+header .wrap,footer .wrap,.row,.cap,.section-head{justify-content:space-between;gap:20px}
+header .wrap{height:87px;border-bottom:1px solid var(--ink)}
+.brand{font-size:28px;gap:9px;font-weight:670;text-decoration:none;white-space:nowrap}
+.brand svg{width:36px;height:36px}
+nav{gap:34px}nav a,.under,.link,.btn{font-size:15px;font-weight:650;text-decoration:none}
+nav a:hover,.link:hover,.under:hover{color:var(--red)}.under,.link{border-bottom:1px solid currentColor;padding-block:5px}
+.btn{display:inline-flex;gap:19px;justify-content:center;padding:15px 22px;line-height:1.3;color:white;background:var(--ink);border:1px solid var(--ink);border-radius:5px;transition:background .16s}
+.btn:hover{background:#244c71;color:white}.btn span{font-size:20px;line-height:1}
+header .btn{padding:11px 18px;gap:13px}
+.hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:clamp(46px,5.3vw,80px) 0}
+.eyebrow,.kicker,.cap,.label,.folio,.fact strong,th:not([scope=row]){font:650 12px/1.4 'Courier New',monospace;letter-spacing:.112em;text-transform:uppercase}
+.eyebrow,.kicker{color:var(--red);display:flex;align-items:center;gap:12px}
+.eyebrow:before,.kicker:before{content:"";width:28px;height:2px;background:var(--sun)}
+h1{font-size:clamp(43px,5.27vw,69px);font-weight:540;line-height:1.012;letter-spacing:-.06em;margin:24px 0 22px}
+h1 span{color:var(--red)}.hero>div{min-width:0}.hero .lede{max-width:min(94%,455px)}.hero .btn,.hero .under{white-space:nowrap}
+.lede{font-size:clamp(17px,1.42vw,20px);color:var(--quiet);max-width:465px;line-height:1.52;text-wrap:pretty}
+.actions{gap:24px;flex-wrap:wrap;margin-top:29px}
+.hero img{display:block;width:104%;height:auto;mix-blend-mode:multiply;filter:brightness(1.14);max-width:54vw}
+.tally{border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;position:relative}
+.tally div{display:flex;gap:16px;align-items:center;padding:0 29px;border-left:1px solid var(--rule)}
+.tally div:first-child{border:0;padding-left:0}.tally div:last-child{padding-right:0}
+.tally b{font:520 clamp(34px,3.3vw,48px)/1.1 var(--serif);letter-spacing:-.06em}
+.tally span{font-size:14px;line-height:1.28;color:var(--quiet);max-width:142px}
+.section{padding-block:clamp(64px,7.2vw,108px)}.section-head{align-items:flex-end;margin:14px 0 34px}
+.section-head>p{color:var(--quiet);max-width:400px}
+.tabs{gap:4px;flex-wrap:wrap}
+.tabs button,.modes button{font-weight:650;padding:10px 17px;border-radius:3px}
+.tabs button:hover,.cities button:hover,.modes button:hover{color:var(--red)}
+.tabs button[aria-pressed=true],.modes button[aria-pressed=true]{background:var(--ink);color:white}
+.paper{background:#fffef9;border:1px solid var(--ink);border-top:4px solid var(--ink);box-shadow:0 5px 0 -1px #e4e0d4,0 6px 0 -1px var(--rule)}
+.cap{padding:17px 32px;border-bottom:1px solid var(--rule);color:var(--quiet)}.cap b{color:var(--red)}
+.brief{display:grid;grid-template-columns:1.04fr 1fr}
+.note,.ask{padding:36px 42px}
+.cities{gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.cities button{font-size:14px;font-weight:600;border-bottom:2px solid transparent;padding:5px 0}
+.cities button[aria-pressed=true]{border-color:var(--sun);color:var(--red)}
+#exTitle{font-size:37px}.fact{margin-top:23px;font-size:17px;max-width:490px}.fact strong{display:block;color:var(--quiet);margin-bottom:6px}
+.ask{border-left:1px dashed var(--rule);display:flex;flex-direction:column;justify-content:center;background:#f5f1e6}
+.ask .label{color:var(--red)}
+blockquote{font-size:clamp(26px,2.65vw,37px);line-height:1.17;margin:18px 0 2px;letter-spacing:-.035em}
+.ask .actions{gap:16px}.ask .link{font-size:14px}@media(max-width:560px){.ask .actions{gap:10px}.ask .link{font-size:13px}}
+#notice,#response,.small{font-size:14px;color:var(--quiet);line-height:1.5}
+#notice{margin-top:9px}.small{margin-top:20px}.band{background:#e9eee9;padding-block:70px}
+.atlas{display:grid;grid-template-columns:34% 1fr;gap:6%;align-items:center}
+.map{display:block;width:100%;overflow:visible;fill:var(--ink);font:600 15px Sans,Arial,sans-serif}
+.dots{fill:#96a99f}.pulse{fill:#ec754e;opacity:.28}.core{fill:var(--red)}
+.map text{stroke:#e9eee9;stroke-width:4;paint-order:stroke}.n{font-weight:850;font-size:17px}
+.modes{gap:7px;flex-wrap:wrap;margin-bottom:17px}.modes button{font-size:14px;padding:7px 12px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{width:22%;text-align:left;font-size:15px}th:not([scope=row]){font-size:11px;letter-spacing:.065em;text-align:center;width:19.5%}
+td,th{border-bottom:1px solid #b3bfb9;padding:8px 2px}
+.hg-c{display:block;text-align:center;padding:9px 0 12px;text-decoration:none;position:relative;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}
+.hg-c:hover,.hg-c[aria-current=true]{background:#fffdf5;box-shadow:inset 0 0 0 1px var(--ink)}
+.hg-c span,.shares b{display:none}.shares span{display:block}
+.hg-c i{height:3px;background:var(--red);position:absolute;bottom:5px;left:0}
+#comparison{min-height:3em;margin-top:17px}
+.request{display:grid;grid-template-columns:.92fr 1.08fr;gap:7%;align-items:start}
+.request h2{margin:17px 0 22px}.request .lede{font-size:18px}
+.request p+p{margin-top:17px}
+form{border-top:3px solid var(--ink);padding:20px 0}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+label{display:block;font-weight:650;font-size:15px}
+input,select,textarea{font-weight:450;display:block;width:100%;min-width:0;padding:13px 11px;border:1px solid #838e91;border-radius:4px;background:#fffef9;margin:6px 0 16px;font-size:16px}
+#coverage{display:block;background:#e9eee9;padding:12px 14px;margin-bottom:18px;font-weight:550;font-size:15px}
+form .actions{margin:16px 0;gap:18px}#draft{height:174px}
+[hidden]{display:none!important}
+.details{border-top:1px solid var(--ink);display:grid;grid-template-columns:.75fr 1.25fr;gap:6%;padding-block:65px}
+.details h2{font-size:40px}details{border-bottom:1px solid var(--rule)}
+summary{display:flex;justify-content:space-between;gap:20px;list-style:none;padding:18px 0;font-weight:650;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--red)}details[open] summary:after{content:"−"}
+details p{margin:0 0 18px;color:var(--quiet)}details h3{font:650 17px Sans,sans-serif;margin-bottom:10px}
+.stats li,.feed li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid #dadad1;font-size:14px}
+.stats,.feed{margin-bottom:20px}.feed span:not(.dot){margin-left:10px}.feed em{font-style:normal}.dot{display:none}
+footer{background:var(--ink);color:var(--paper)}footer .wrap{padding-block:37px;flex-wrap:wrap}footer p{font-size:14px}
+@media(max-width:1050px){
+nav{gap:18px}.tally div{padding-inline:18px;gap:10px}.hero img{width:100%}.hero{grid-template-columns:52% 48%}
+.tally span{font-size:13px}.note,.ask{padding:27px}.atlas{grid-template-columns:29% 1fr;gap:6%}.map text{font-size:19px}.section-head{align-items:flex-start;flex-direction:column}.section-head>p{max-width:630px}
 }
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body { margin:0; background:var(--bg); color:var(--text); font-family:Geist,system-ui,sans-serif; font-size:17px; line-height:1.55; -webkit-font-smoothing:antialiased; }
-a { color:inherit; }
-:focus-visible { outline:2px solid var(--cyan); outline-offset:3px; border-radius:6px; }
-.wrap { max-width:1200px; margin:0 auto; padding:0 28px; }
-
-/* nav */
-.nav { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); background:rgba(7,11,24,.72); border-bottom:1px solid var(--line); }
-.nav .wrap { display:flex; align-items:center; justify-content:space-between; height:66px; }
-.logo { display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; text-decoration:none; letter-spacing:-.01em; }
-.logo svg { width:28px; height:28px; }
-.nav nav { display:flex; align-items:center; gap:28px; font-size:15px; color:var(--muted); }
-.nav nav a { text-decoration:none; }
-.nav nav a:hover { color:var(--text); }
-.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; font:600 15.5px/1 Geist,sans-serif; padding:14px 20px; border-radius:10px; text-decoration:none; border:1px solid transparent; transition:transform .15s, background .15s, box-shadow .15s; white-space:nowrap; }
-.btn-p { background:linear-gradient(180deg,#6f9bff,#3d6bff); color:#fff; box-shadow:0 0 0 1px rgba(255,255,255,.12) inset, 0 8px 24px -8px rgba(61,107,255,.7); }
-.btn-p:hover { transform:translateY(-1px); box-shadow:0 0 0 1px rgba(255,255,255,.2) inset, 0 12px 30px -8px rgba(61,107,255,.85); }
-.btn-s { background:rgba(255,255,255,.04); border-color:var(--line2); color:var(--text); }
-.btn-s:hover { background:rgba(255,255,255,.08); }
-.nav .btn { padding:10px 15px; font-size:14.5px; }
-.nav nav .btn { color:#fff; }
-
-/* hero */
-.hero { position:relative; overflow:hidden; padding:96px 0 0; }
-.hero::before { content:""; position:absolute; inset:0; background:
-  radial-gradient(60% 50% at 50% 0%, rgba(61,107,255,.28), transparent 70%),
-  radial-gradient(30% 30% at 85% 30%, rgba(125,211,252,.10), transparent 70%); pointer-events:none; }
-.hero::after { content:""; position:absolute; inset:0; background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size:56px 56px; mask-image:radial-gradient(70% 60% at 50% 20%, #000 30%, transparent 75%); -webkit-mask-image:radial-gradient(70% 60% at 50% 20%, #000 30%, transparent 75%); opacity:.5; pointer-events:none; }
-.hero .wrap { position:relative; z-index:1; text-align:center; }
-.badge { display:inline-flex; align-items:center; gap:10px; font-size:14px; color:var(--muted); background:rgba(255,255,255,.04); border:1px solid var(--line2); padding:7px 14px 7px 10px; border-radius:999px; margin-bottom:26px; text-decoration:none; }
-.badge b { color:var(--text); font-weight:600; }
-.live { width:8px; height:8px; border-radius:50%; background:var(--green); box-shadow:0 0 0 0 rgba(52,211,153,.6); animation:live 2s infinite; }
-@keyframes live { 0% { box-shadow:0 0 0 0 rgba(52,211,153,.55); } 70% { box-shadow:0 0 0 9px rgba(52,211,153,0); } 100% { box-shadow:0 0 0 0 rgba(52,211,153,0); } }
-h1 { font-size:clamp(42px,6.6vw,84px); line-height:.98; letter-spacing:-.045em; font-weight:700; margin:0 auto 24px; max-width:13em;
-  background:linear-gradient(180deg,#fff 30%,#b9c6ea); -webkit-background-clip:text; background-clip:text; color:transparent; }
-.lede { font-size:clamp(18px,1.6vw,21px); color:var(--muted); max-width:38em; margin:0 auto 34px; }
-.ctas { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-.note { font-size:14px; color:var(--dim); margin:18px 0 0; }
-
-.stage { position:relative; margin:64px auto 0; max-width:1100px; perspective:1800px; }
-.stage::before { content:""; position:absolute; left:8%; right:8%; top:8%; height:70%; background:radial-gradient(closest-side, rgba(61,107,255,.45), transparent); filter:blur(30px); }
-.app { position:relative; text-align:left; background:linear-gradient(180deg,#121b37,#0c1329); border:1px solid var(--line2); border-radius:16px; box-shadow:0 50px 120px -40px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.03) inset; transform:rotateX(14deg); transform-origin:50% 0; overflow:hidden; font-size:14px; }
-.chrome { display:flex; align-items:center; gap:7px; padding:12px 16px; border-bottom:1px solid var(--line); color:var(--dim); font-size:13px; }
-.chrome i { width:11px; height:11px; border-radius:50%; background:#26304f; }
-.chrome span { margin-left:10px; }
-.app-body { display:grid; grid-template-columns:200px 1fr; }
-.app aside { border-right:1px solid var(--line); padding:16px 12px; }
-.app aside p { color:var(--dim); font-size:12px; margin:6px 8px 8px; }
-.app aside ul { list-style:none; margin:0 0 14px; padding:0; }
-.app aside li { display:flex; justify-content:space-between; padding:7px 8px; border-radius:7px; color:var(--muted); }
-.app aside li b { color:var(--text); font-weight:600; }
-.app aside li.on { background:rgba(91,140,255,.14); color:var(--text); }
-.app-main { padding:18px; }
-.kpis { display:grid; grid-template-columns:repeat(3,1fr) 1.3fr; gap:12px; margin-bottom:14px; }
-.kpis > div { background:rgba(255,255,255,.03); border:1px solid var(--line); border-radius:11px; padding:12px 14px; }
-.kpis span { display:block; color:var(--dim); font-size:12px; }
-.kpis b { display:block; font-size:28px; letter-spacing:-.02em; margin:4px 0 0; }
-.kpis b.g { color:var(--green); } .kpis b.r { color:var(--red); }
-.kpis small { color:var(--dim); font-size:12px; }
-.yrs { display:flex; align-items:flex-end; gap:6px; height:58px; margin-top:6px; }
-.yb { flex:1; height:100%; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:3px; }
-.yb i { display:block; width:100%; background:linear-gradient(180deg,var(--cyan),var(--blue2)); border-radius:3px 3px 1px 1px; }
-.yb span { font-size:10.5px; color:var(--dim); }
-.list { border:1px solid var(--line); border-radius:11px; overflow:hidden; }
-.row { display:grid; grid-template-columns:1.6fr 1.3fr .7fr .9fr; gap:14px; align-items:center; padding:11px 14px; border-top:1px solid var(--line); }
-.row.head { border-top:0; color:var(--dim); font-size:12px; background:rgba(255,255,255,.02); padding:9px 14px; }
-.biz b { display:block; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.biz span { color:var(--dim); font-size:12px; }
-.bar { display:flex; align-items:center; gap:8px; }
-.bar i { height:6px; border-radius:3px; background:linear-gradient(90deg,var(--blue2),var(--cyan)); }
-.bar em { font-style:normal; font-weight:600; }
-.since { color:var(--muted); }
-.pill-r, .pill-g { display:inline-block; font-size:11.5px; font-weight:600; padding:3px 8px; border-radius:6px; }
-.pill-r { color:var(--red); background:rgba(251,113,133,.12); }
-.pill-g { color:var(--green); background:rgba(52,211,153,.12); }
-.fade { height:120px; margin-top:-120px; position:relative; background:linear-gradient(180deg,transparent,var(--bg)); }
-
-/* stats */
-.stats { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin-top:40px; }
-.stat { padding:34px 28px; border-left:1px solid var(--line); }
-.stat:first-child { border-left:0; }
-.stat b { display:block; font-size:clamp(32px,3.6vw,46px); font-weight:700; letter-spacing:-.035em; line-height:1; }
-.stat span { display:block; color:var(--muted); font-size:15px; margin-top:10px; max-width:16em; }
-
-/* sections */
-.sec { padding:120px 0; }
-.sec-head { max-width:720px; margin-bottom:56px; }
-h2 { font-size:clamp(32px,4vw,52px); line-height:1.04; letter-spacing:-.04em; font-weight:700; margin:0 0 18px; }
-.sec-head p { color:var(--muted); font-size:19px; margin:0; }
-.kicker { display:inline-block; color:var(--cyan); font-size:15px; font-weight:500; margin-bottom:14px; }
-
-/* bento */
-.bento { display:grid; grid-template-columns:repeat(6,1fr); gap:16px; }
-.card { background:linear-gradient(180deg,var(--panel2),var(--panel)); border:1px solid var(--line); border-radius:18px; padding:26px; position:relative; overflow:hidden; }
-.card h3 { font-size:19px; letter-spacing:-.015em; margin:0 0 6px; font-weight:600; }
-.card > p { color:var(--muted); margin:0 0 20px; font-size:15.5px; }
-.c-map { grid-column:span 4; grid-row:span 2; }
-.c-feed { grid-column:span 2; grid-row:span 2; }
-.c-gaps, .c-acct, .c-trade { grid-column:span 2; }
-.map { width:100%; height:auto; display:block; margin-top:6px; }
-.map .dots circle { fill:rgba(148,170,230,.20); }
-.map .core { fill:var(--cyan); }
-.map .pulse { fill:rgba(91,140,255,.22); stroke:rgba(125,211,252,.55); stroke-width:1; transform-box:fill-box; transform-origin:center; animation:pulse 3.2s ease-out infinite; }
-.map .city:nth-child(3) .pulse { animation-delay:.8s; } .map .city:nth-child(4) .pulse { animation-delay:1.6s; } .map .city:nth-child(5) .pulse { animation-delay:2.4s; }
-@keyframes pulse { 0% { transform:scale(.55); opacity:1; } 100% { transform:scale(1.25); opacity:.15; } }
-.map text { fill:var(--muted); font-size:13px; font-family:Geist,sans-serif; }
-.map text .n { fill:#fff; font-size:20px; font-weight:700; }
-.feedbox { height:420px; overflow:auto; scrollbar-color:#526a98 transparent; }
-.feed { list-style:none; margin:0; padding:0; }
-.feed li { display:grid; grid-template-columns:auto 1fr; gap:4px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
-.feed .dot { width:8px; height:8px; margin-top:7px; border-radius:50%; background:var(--green); box-shadow:0 0 12px var(--green); }
-.feed b { display:block; font-weight:600; font-size:15px; }
-.feed div span { color:var(--muted); font-size:13px; }
-.feed em { grid-column:2; font-style:normal; color:var(--green); font-size:13px; }
-.gap { margin-bottom:16px; }
-.gap-top { display:flex; justify-content:space-between; font-size:15px; color:var(--muted); margin-bottom:7px; }
-.gap-top b { color:var(--text); }
-.meter { height:8px; border-radius:4px; background:rgba(255,255,255,.06); overflow:hidden; }
-.meter i { display:block; height:100%; border-radius:4px; background:linear-gradient(90deg,#f43f5e,var(--red)); }
-.stack { display:flex; height:14px; border-radius:7px; overflow:hidden; gap:2px; margin-bottom:16px; }
-.legend { list-style:none; margin:0; padding:0; display:grid; gap:8px; font-size:14.5px; color:var(--muted); }
-.legend li { display:flex; align-items:center; gap:9px; }
-.legend li span { width:10px; height:10px; border-radius:3px; }
-.legend li b { margin-left:auto; color:var(--text); font-weight:600; }
-.tr { display:grid; grid-template-columns:70px 1fr 48px; gap:12px; align-items:center; margin-bottom:12px; font-size:14.5px; color:var(--muted); }
-.tbar { height:8px; border-radius:4px; background:rgba(255,255,255,.06); }
-.tbar i { display:block; height:100%; border-radius:4px; background:linear-gradient(90deg,var(--blue2),var(--cyan)); }
-.tr b { color:var(--text); text-align:right; }
-
-/* light section */
-.light { background:var(--paper); color:var(--ink); }
-.light .sec-head p { color:var(--ink-m); }
-.light .kicker { color:var(--blue2); }
-.hg { display:grid; grid-template-columns:170px repeat(4,1fr); gap:8px; }
-.hg-h { font-weight:600; font-size:15px; padding:0 4px 6px; color:var(--ink-m); }
-.hg-m { display:flex; align-items:center; font-weight:600; font-size:16px; }
-.hg-c { border-radius:14px; padding:18px; background:rgba(31,75,183,var(--a));text-decoration:none; color:var(--ink); min-height:118px; border:1px solid rgba(13,19,40,.05); }
-.hg-c b { display:block; font-size:34px; letter-spacing:-.03em; line-height:1; margin-bottom:8px; }
-.hg-c span { display:block; font-size:13.5px; }
-.hg-c:focus-visible,.hg-c:hover { outline:3px solid #16377b; outline-offset:2px; }
-.hg-c[style*="--a:0.9"], .hg-c[style*="--a:1.0"], .hg-c[style*="--a:0.8"], .hg-c[style*="--a:0.7"], .hg-c[style*="--a:0.6"] { color:#fff; }
-.hg-ct { margin-top:4px; }
-.hg-note { color:var(--ink-m); font-size:14px; margin-top:18px; }
-
-.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; counter-reset:s; list-style:none; margin:0; padding:0; position:relative; }
-.steps li { background:#fff; border:1px solid var(--pline); border-radius:18px; padding:28px; counter-increment:s; box-shadow:0 1px 0 rgba(13,19,40,.03); }
-.steps li::before { content:counter(s); display:grid; place-items:center; width:38px; height:38px; border-radius:11px; background:var(--ink); color:#fff; font-weight:700; margin-bottom:22px; }
-.steps h3 { margin:0 0 8px; font-size:20px; letter-spacing:-.015em; }
-.steps p { margin:0; color:var(--ink-m); }
-
-/* pricing */
-.plans { display:grid; grid-template-columns:1fr 1fr 1.1fr; gap:16px; align-items:stretch; }
-.plan { background:linear-gradient(180deg,var(--panel2),var(--panel)); border:1px solid var(--line); border-radius:20px; padding:30px; display:flex; flex-direction:column; }
-.plan.pro { border-color:rgba(91,140,255,.6); box-shadow:0 0 0 1px rgba(91,140,255,.35), 0 30px 80px -30px rgba(61,107,255,.6); background:linear-gradient(180deg,#17234a,#101a38); }
-.plan .tag { align-self:flex-start; font-size:12.5px; font-weight:600; color:var(--cyan); background:rgba(125,211,252,.1); border:1px solid rgba(125,211,252,.3); padding:4px 10px; border-radius:999px; margin-bottom:14px; }
-.plan h3 { margin:0; font-size:18px; font-weight:600; color:var(--muted); }
-.price { font-size:52px; font-weight:700; letter-spacing:-.045em; margin:10px 0 2px; line-height:1.05; }
-.price small { font-size:16px; color:var(--muted); font-weight:500; letter-spacing:0; }
-.plan .for { color:var(--muted); margin:0 0 22px; font-size:15px; }
-.plan ul { list-style:none; margin:0 0 28px; padding:0; display:grid; gap:11px; font-size:15.5px; }
-.plan li { display:flex; gap:10px; }
-.plan li::before { content:""; flex:none; width:18px; height:18px; margin-top:2px; border-radius:50%; background:rgba(52,211,153,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%2334d399' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat; }
-.plan .btn { margin-top:auto; }
-.payline { text-align:center; color:var(--dim); font-size:14.5px; margin-top:26px; }
-
-/* faq */
-.faq { max-width:820px; margin:0 auto; }
-details { border-bottom:1px solid var(--line); }
-summary { cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 0; font-size:18px; font-weight:500; }
-summary::-webkit-details-marker { display:none; }
-summary::after { content:""; flex:none; width:22px; height:22px; border-radius:50%; border:1px solid var(--line2); background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 5v10M5 10h10' stroke='%2393a0c2' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat; transition:transform .2s; }
-details[open] summary::after { transform:rotate(45deg); }
-details p { color:var(--muted); margin:0 0 22px; max-width:46em; }
-
-/* cta */
-.cta { position:relative; overflow:hidden; text-align:center; border:1px solid var(--line2); border-radius:28px; padding:84px 28px; background:radial-gradient(60% 90% at 50% 0%, rgba(61,107,255,.45), transparent 70%), var(--bg2); }
-.cta h2 { max-width:14em; margin:0 auto 16px; }
-.cta p { color:var(--muted); margin:0 auto 30px; max-width:34em; font-size:19px; }
-footer { border-top:1px solid var(--line); margin-top:96px; }
-footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; padding-top:34px; padding-bottom:48px; color:var(--dim); font-size:14px; }
-
-/* reveal */
-.rv { opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
-.rv.in { opacity:1; transform:none; }
-
-@media (max-width: 1000px) {
-  .c-map, .c-feed { grid-column:span 6; grid-row:auto; }
-  .c-gaps, .c-acct, .c-trade { grid-column:span 3; }
-  .c-trade { grid-column:span 6; }
-  .plans { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
-  .stats { grid-template-columns:repeat(2,1fr); }
-  .stat:nth-child(3) { border-left:0; }
-  .stat:nth-child(n+3) { border-top:1px solid var(--line); }
-  .app-body { grid-template-columns:1fr; }
-  .app aside { display:none; }
-  .kpis { grid-template-columns:repeat(3,1fr); }
-  .kpis .years { display:none; }
+@media(max-width:840px){
+nav{display:none}.hero{grid-template-columns:minmax(0,1fr);padding:42px 0 30px}.hero img{width:min(90%,510px);max-width:none;margin:28px auto 0}
+h1{font-size:clamp(45px,9vw,64px);margin-block:17px}.lede{max-width:580px}.tally{grid-template-columns:1fr 1fr;row-gap:21px}.tally div:nth-child(odd){padding-left:0;border:0}
+.brief,.atlas,.request,.details{grid-template-columns:1fr;gap:0}.atlas figure{display:none}.ask{border:0;border-top:1px dashed var(--rule)}
+form{margin-top:30px}.band{padding-block:48px}.details h2{margin-bottom:18px}.section-head{margin-bottom:20px}.section-head h2{font-size:40px}
 }
-@media (max-width: 720px) {
-  .wrap { padding:0 18px; }
-  .nav nav a:not(.btn) { display:none; }
-  .hero { padding-top:64px; }
-  .app { transform:none; font-size:12.5px; }
-  .row { grid-template-columns:1.5fr 1fr; }
-  .row > div:nth-child(3), .row > div:nth-child(4) { display:none; }
-  .kpis { grid-template-columns:1fr 1fr; }
-  .kpis > div:nth-child(3) { display:none; }
-  .c-gaps, .c-acct { grid-column:span 6; }
-  .sec { padding:84px 0; }
-  .hg { grid-template-columns:repeat(4,1fr); gap:6px; }
-  .hg-h:first-child { display:none; }
-  .hg-m { grid-column:1 / -1; margin-top:12px; }
-  .hg-c { padding:12px 10px; min-height:0; }
-  .hg-c b { font-size:22px; }
-  .hg-c span { font-size:11.5px; }
-  .hg-ct { display:none!important; }
-  .steps { grid-template-columns:1fr; }
-  .feedbox { height:340px; }
-  .map text { font-size:20px; } .map text .n { font-size:28px; }
+@media(max-width:560px){
+header .wrap{height:69px}.brand{font-size:21px;gap:6px}.brand svg{width:26px;height:26px}header .btn{padding:10px 12px;font-size:13px;gap:6px}header .btn span{display:none}
+.eyebrow,.kicker,.cap,.label{font-size:10.5px;letter-spacing:.07em}.hero{padding-top:34px}h1{font-size:clamp(34px,11.05vw,58px)}.actions{gap:15px;margin-top:21px}.btn,.under{font-size:14px}.btn{padding:14px;gap:9px}
+.hero img{width:100%;margin-top:32px}.modes button{font-size:13px;padding-inline:7px}.tally div{flex-direction:column;align-items:start;gap:4px}.tally span{font-size:13px}
+.section{padding-block:51px}.tabs{justify-content:space-between;width:100%;gap:1px}.tabs button{padding:9px 8px;font-size:14px}
+.cap{padding:12px 15px;gap:6px;flex-wrap:wrap}.note,.ask{padding:22px 18px}.fact{font-size:16px}.cities{gap:12px}#exTitle{font-size:31px}.inputs{grid-template-columns:1fr;gap:0}
+th{font-size:12px}th:not([scope=row]){font:650 11px Sans,Arial,sans-serif;letter-spacing:0;text-transform:none}.hg-c{font-size:16px}
+th:first-child{overflow-wrap:anywhere}.feed span:not(.dot){display:block;margin:0}.feed em{white-space:nowrap}
 }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior:auto; }
-  *, *::before, *::after { animation:none!important; transition:none!important; }
-  .rv { opacity:1; transform:none; }
-}
-</style>
-</head>
-<body>
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Local Ad Watch home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#131d3a"/><circle cx="16" cy="16" r="9" fill="none" stroke="#5b8cff" stroke-width="2.4"/><circle cx="16" cy="16" r="3.6" fill="#7dd3fc"/></svg>
-      Local Ad Watch
-    </a>
-    <nav aria-label="Main">
-      <a href="#data">Data</a><a href="#market">Texas</a><a href="#explore">Territories</a><a href="#faq">FAQ</a>
-      <a class="btn btn-p" href="#explore">Free sample</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-<style>
-.hero{padding:76px 0 66px}.hero .split,.searchbox{display:grid;grid-template-columns:1fr 1fr;gap:6%;text-align:left;align-items:center}.hero h1{font-size:clamp(45px,4.85vw,72px);line-height:1.03;margin:0 0 22px;letter-spacing:-.045em;color:#f5f8ff;background:none}
-h1 em{font-style:normal;color:#8cd9ff}.hero .lede{margin:0 0 28px;font-size:19px;color:#bac8e9}.ctas{justify-content:flex-start;gap:10px}.hero .note,.scope{font-size:13px;color:#a1b0d1}.btn{cursor:pointer}.btn-p{background:#385ce0}
-.example{border-radius:22px;padding:30px;border:1px solid #394c79;box-shadow:0 22px 80px #02051a88;background:linear-gradient(120deg,#18274e,#0d162a)}.example h2,.searchbox h2{font-size:clamp(30px,3vw,42px);letter-spacing:-.045em;line-height:1.1;margin:16px 0}.cap{display:flex;justify-content:space-between}.cap,.searchbox small,.example b{font-size:12px;letter-spacing:.085em;font-weight:700;color:#91baff}.example b{display:block;margin:0 0 5px;text-transform:uppercase}
-.switches{display:flex;gap:8px;margin-bottom:16px}.switches button{border:1px solid #435781;background:transparent;color:#c2d2f6;font:600 13px system-ui;border-radius:20px;padding:7px 14px;cursor:pointer}.switches [aria-pressed=true]{background:#cae8ff;color:#0a244c;border-color:transparent}
-.fact{border-top:1px solid #38486c;padding:14px 0;font-size:16px;line-height:1.45}.ask{background:#102e36;padding:18px;border-radius:12px;border-left:3px solid #5becbe}.ask b,.searchbox small{color:#75e5c6}.ask p{font-size:18px;font-weight:600;line-height:1.4;margin:0}.example .scope{margin:14px 0 0}
-section[id]{scroll-margin-top:80px}.searchbox{grid-template-columns:.78fr 1.22fr;padding:40px;background:#0f1933;border:1px solid #293964;border-radius:20px;margin-bottom:48px}.searchbox p{color:#aabce1}.fields{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.searchbox label{font-size:14px;color:#dbe6ff;font-weight:600}select,input,textarea{display:block;border:1px solid #4a5d82;border-radius:9px;color:#fff;background:#09112a;padding:12px;width:100%;font:16px system-ui;margin:5px 0 0}input::placeholder{color:#9aabcd}textarea[hidden]{display:none}textarea{min-height:135px}output{display:block;color:#8debd0;font-size:14px;margin:12px 0}.searchbox .ctas{margin:18px 0 0}.searchbox .scope{margin:10px 0 0}.cta .ctas{justify-content:center}.cta small{color:#9aabcd}
-@media(max-width:980px){.hero .split,.searchbox{grid-template-columns:1fr;gap:32px}.hero .split{max-width:700px}.hero h1{font-size:clamp(42px,7vw,64px)}.searchbox{padding:26px}.hero{padding:44px 0}.example{padding:22px}}
-@media(max-width:580px){.btn{font-size:14px;padding:13px}.nav .btn{padding:9px;font-size:13px}.hero .lede{font-size:17px}.hero .ctas .btn:first-child{flex:1}.example,.searchbox{padding:18px}.switches button{padding:6px 10px}.fields{grid-template-columns:1fr}.searchbox .btn{width:100%}.hero .badge{font-size:12px}.logo{font-size:15px;gap:5px}.logo svg{width:23px}.stat{padding:14px}.example .cap{font-size:11px}.hg-c{padding:8px 5px}.scope{line-height:1.5}.hg-h{font-size:12px}.nav .wrap{height:56px}.nav nav{gap:4px}}
-</style>
-<section class="hero">
-<div class="wrap split">
-<div>
-<a class="badge" href="#market"><span class="live"></span>Texas field report &nbsp;·&nbsp; 15–16 Dec 2026</a>
-<h1>Find advertisers where you can <em>take on clients.</em></h1>
-<p class="lede">Explore 1,826 Texas businesses with Google ads in our December study. See what they promote, compare it with their mobile homepage and start a more specific conversation.</p>
-<div class="ctas"><a class="btn btn-p" href="#explore">Explore my territory &nbsp; ↓</a><a class="btn btn-s" href="#market">Market data</a></div>
-<p class="note">For agencies working with dentists and home services.</p>
-</div>
-<section class="example" aria-label="Three sample briefs">
-<div class="cap"><span>FIELD NOTES &nbsp; / &nbsp; DENTAL</span><span id="exIndex">01 &nbsp; / &nbsp; 03</span></div>
-<h2 id="exTitle">Murphy, TX</h2>
-<div class="switches" role="group" aria-label="Choose a sample"></div>
-<div class="fact"><b>Google ad</b><div id="exAd">$90 limited emergency exam and X-rays.</div></div>
-<div class="fact"><b>Mobile homepage</b><div id="exHome">The chat window offered help with emergencies and finding an appointment.</div></div>
-<div class="ask"><b>Conversation starter</b><p id="exAsk">When a patient asks about the $90 exam in chat, how quickly can your team confirm a slot?</p></div>
-<p class="scope">Reviewed Dec 16, 2026. The ad and homepage were captured separately. Current availability and the ad’s landing page are unverified.</p>
+@media(max-width:370px){.tabs button{font-size:12px;padding:9px 6px}.brand{font-size:18px}header .btn{padding:9px;font-size:12px;white-space:nowrap}header .wrap{gap:5px}header .brand{font-size:17px;gap:4px}.hero .actions{gap:11px}.hero .btn{padding-inline:9px}.hero .lede{max-width:100%}.hero .actions a{font-size:13px}}
+@media print{header,footer,.hero,.tabs,.tally,.band,.request,.actions,.details,.cities,.skip,.hero+div{display:none!important}.brief{display:block}.ask{border-left:0}.section{padding-top:20px}}
+</style></head>
+<body id="top"><a class="skip" href="#examples">Skip to examples</a>
+<header><div class="wrap"><a class="brand" href="#top" aria-label="Local Ad Watch home">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M0 20Q20 -10 40 20Q20 50 0 20Z"/><circle cx="20" cy="20" r="12" fill="#fbf9f1"/><path fill="#ea511a" d="m20 8 2.9 8.4 9 .1-7.2 5.3 2.6 8.6-7.3-5.2-7.3 5.2 2.6-8.6-7.2-5.3 9-.1Z"/></svg>Local Ad Watch</a>
+<nav aria-label="Main"><a href="#examples">Sample briefs</a><a href="#market">Coverage</a><a href="#faq">How it works</a></nav>
+<a class="btn" href="#explore">Get a free sample <span aria-hidden="true">↗</span></a></div></header>
+<main>
+<section class="wrap hero"><div>
+<p class="eyebrow">Texas edition &nbsp; / &nbsp; December 2026</p>
+<h1>Find local <br>advertisers. <br><span>Know what to ask.</span></h1>
+<p class="lede">See what a business promises in its Google ads, what customers see on mobile, and a question your agency can bring to the first call.</p>
+<div class="actions"><a class="btn" href="#examples">See a sample brief <span aria-hidden="true">↓</span></a><a class="under" href="#market">Explore coverage</a></div>
+</div><img src="press/austin.webp" width="1536" height="1024" fetchpriority="high" alt="Illustration of a work van outside an Austin storefront with the Texas Capitol in the distance"></section>
+<div class="wrap tally" aria-label="December 15, 2026 research snapshot">
+<div><b>6,752</b><span>business websites checked</span></div><div><b>1,826</b><span>advertisers in the 30-day sample</span></div>
+<div><b>4</b><span>Texas metro areas covered</span></div><div><b>4</b><span>industries researched</span></div></div>
+<section class="wrap section" id="examples">
+<p class="kicker">01 &nbsp; / &nbsp; Inside a brief</p>
+<div class="section-head"><h2>From ad to first call</h2>
+<div class="tabs" role="group" aria-label="Choose an industry"><button data-sector="roofing" aria-pressed="true">Roofing</button><button data-sector="hvac" aria-pressed="false">HVAC</button><button data-sector="plumbing" aria-pressed="false">Plumbing</button><button data-sector="dental" aria-pressed="false">Dental</button></div></div>
+<article class="paper">
+<div class="cap"><b id="industry">Roofing · Texas</b><span>Reviewed Dec 16, 2026</span></div>
+<div class="brief"><div class="note">
+<div class="cities" role="group" aria-label="Choose an example city"></div>
+<div aria-live="polite"><h3 id="exTitle">Austin, TX</h3>
+<p class="fact"><strong>Google ad</strong><span id="exAd">A roofer advertised free estimates in Leander and invited homeowners to book online.</span></p>
+<p class="fact"><strong>Mobile homepage</strong><span id="exHome">The Austin company offered a quote for three roof types in under two minutes and a separate calendar for a free inspection.</span></p></div>
+</div><div class="ask"><span class="label">A question for the owner</span>
+<blockquote id="exAsk">How many homeowners who get a quick quote go on to book an inspection?</blockquote>
+<div class="actions"><a href="#explore" class="link" id="like">Request similar briefs ↗</a><button class="link" id="share">Copy brief link</button><button class="link" id="print">Print</button></div>
+<div id="notice" role="status"></div><input id="permalink" aria-label="Public brief link" readonly hidden>
+</div></div></article>
+<p class="small">These examples summarize dated observations. We visited the homepage separately. The ad may have led to a different page.</p>
 </section>
-</div>
-</section>
-<section class="wrap" id="explore" tabindex="-1">
-<div class="searchbox">
-<div><small>RESEARCH SAMPLE</small><h2>Which market is open?</h2><p>Choose a metro and trade to see the December sample. Add an optional city, ZIP or specialty to your request. Exact matches require a separate check.</p></div>
-<form id="area" autocomplete="off">
-<div class="fields">
-<label>Metro<select id="metro" name="metro"><option value="dfw">Dallas–Fort Worth</option><option value="houston">Houston</option><option value="austin">Austin</option><option value="san_antonio">San Antonio</option></select></label>
-<label>Trade<select id="trade" name="trade"><option value="dental">Dental</option><option value="hvac">HVAC</option><option value="plumbing">Plumbing</option><option value="roofing">Roofing</option></select></label>
-</div>
-<output id="coverage" aria-live="polite">524 advertisers out of 1,677 checked in DFW dental</output>
-<label>Optional area or specialty<input id="focus" maxlength="100" placeholder="e.g. Plano, 75024, orthodontics" autocomplete="off"></label>
-<p class="scope">Prefer to write directly? <a href="mailto:mo@localadwatch.app">mo@localadwatch.app</a></p>
-<div class="ctas"><a class="btn btn-p" id="request" href="mailto:mo@localadwatch.app?subject=Research%20sample">Request a sample by email ↗</a><button class="btn btn-s" type="button" id="copy">Copy request</button></div>
-<p class="scope" id="response" role="status">Opens your email app. No client list needed. Up to three examples where available.</p>
+<section class="band" id="market"><div class="wrap"><p class="kicker">02 &nbsp; / &nbsp; Territory guide</p>
+<div class="section-head"><h2>Compare Texas markets</h2><p>Choose a number to start a request. Counts show businesses with Google ad activity in the 30 days through December 15, 2026.</p></div>
+<div class="atlas"><figure><svg viewBox="-20 -10 560 511" class="map" role="img" aria-label="Texas map: advertisers per metro, Dallas-Fort Worth 760, Houston 587, Austin 277, San Antonio 202"><g class="dots"><circle cx="149.8" cy="0.0" r="2.1"/><circle cx="162.3" cy="0.0" r="2.1"/><circle cx="174.8" cy="0.0" r="2.1"/><circle cx="187.3" cy="0.0" r="2.1"/><circle cx="199.8" cy="0.0" r="2.1"/><circle cx="212.3" cy="0.0" r="2.1"/><circle cx="224.8" cy="0.0" r="2.1"/><circle cx="237.3" cy="0.0" r="2.1"/><circle cx="249.7" cy="0.0" r="2.1"/><circle cx="262.2" cy="0.0" r="2.1"/><circle cx="149.8" cy="12.5" r="2.1"/><circle cx="162.3" cy="12.5" r="2.1"/><circle cx="174.8" cy="12.5" r="2.1"/><circle cx="187.3" cy="12.5" r="2.1"/><circle cx="199.8" cy="12.5" r="2.1"/><circle cx="212.3" cy="12.5" r="2.1"/><circle cx="224.8" cy="12.5" r="2.1"/><circle cx="237.3" cy="12.5" r="2.1"/><circle cx="249.7" cy="12.5" r="2.1"/><circle cx="262.2" cy="12.5" r="2.1"/><circle cx="149.8" cy="25.0" r="2.1"/><circle cx="162.3" cy="25.0" r="2.1"/><circle cx="174.8" cy="25.0" r="2.1"/><circle cx="187.3" cy="25.0" r="2.1"/><circle cx="199.8" cy="25.0" r="2.1"/><circle cx="212.3" cy="25.0" r="2.1"/><circle cx="224.8" cy="25.0" r="2.1"/><circle cx="237.3" cy="25.0" r="2.1"/><circle cx="249.7" cy="25.0" r="2.1"/><circle cx="262.2" cy="25.0" r="2.1"/><circle cx="149.8" cy="37.5" r="2.1"/><circle cx="162.3" cy="37.5" r="2.1"/><circle cx="174.8" cy="37.5" r="2.1"/><circle cx="187.3" cy="37.5" r="2.1"/><circle cx="199.8" cy="37.5" r="2.1"/><circle cx="212.3" cy="37.5" r="2.1"/><circle cx="224.8" cy="37.5" r="2.1"/><circle cx="237.3" cy="37.5" r="2.1"/><circle cx="249.7" cy="37.5" r="2.1"/><circle cx="262.2" cy="37.5" r="2.1"/><circle cx="149.8" cy="49.9" r="2.1"/><circle cx="162.3" cy="49.9" r="2.1"/><circle cx="174.8" cy="49.9" r="2.1"/><circle cx="187.3" cy="49.9" r="2.1"/><circle cx="199.8" cy="49.9" r="2.1"/><circle cx="212.3" cy="49.9" r="2.1"/><circle cx="224.8" cy="49.9" r="2.1"/><circle cx="237.3" cy="49.9" r="2.1"/><circle cx="249.7" cy="49.9" r="2.1"/><circle cx="262.2" cy="49.9" r="2.1"/><circle cx="149.8" cy="62.4" r="2.1"/><circle cx="162.3" cy="62.4" r="2.1"/><circle cx="174.8" cy="62.4" r="2.1"/><circle cx="187.3" cy="62.4" r="2.1"/><circle cx="199.8" cy="62.4" r="2.1"/><circle cx="212.3" cy="62.4" r="2.1"/><circle cx="224.8" cy="62.4" r="2.1"/><circle cx="237.3" cy="62.4" r="2.1"/><circle cx="249.7" cy="62.4" r="2.1"/><circle cx="262.2" cy="62.4" r="2.1"/><circle cx="149.8" cy="74.9" r="2.1"/><circle cx="162.3" cy="74.9" r="2.1"/><circle cx="174.8" cy="74.9" r="2.1"/><circle cx="187.3" cy="74.9" r="2.1"/><circle cx="199.8" cy="74.9" r="2.1"/><circle cx="212.3" cy="74.9" r="2.1"/><circle cx="224.8" cy="74.9" r="2.1"/><circle cx="237.3" cy="74.9" r="2.1"/><circle cx="249.7" cy="74.9" r="2.1"/><circle cx="262.2" cy="74.9" r="2.1"/><circle cx="149.8" cy="87.4" r="2.1"/><circle cx="162.3" cy="87.4" r="2.1"/><circle cx="174.8" cy="87.4" r="2.1"/><circle cx="187.3" cy="87.4" r="2.1"/><circle cx="199.8" cy="87.4" r="2.1"/><circle cx="212.3" cy="87.4" r="2.1"/><circle cx="224.8" cy="87.4" r="2.1"/><circle cx="237.3" cy="87.4" r="2.1"/><circle cx="249.7" cy="87.4" r="2.1"/><circle cx="262.2" cy="87.4" r="2.1"/><circle cx="149.8" cy="99.9" r="2.1"/><circle cx="162.3" cy="99.9" r="2.1"/><circle cx="174.8" cy="99.9" r="2.1"/><circle cx="187.3" cy="99.9" r="2.1"/><circle cx="199.8" cy="99.9" r="2.1"/><circle cx="212.3" cy="99.9" r="2.1"/><circle cx="224.8" cy="99.9" r="2.1"/><circle cx="237.3" cy="99.9" r="2.1"/><circle cx="249.7" cy="99.9" r="2.1"/><circle cx="262.2" cy="99.9" r="2.1"/><circle cx="274.7" cy="99.9" r="2.1"/><circle cx="287.2" cy="99.9" r="2.1"/><circle cx="149.8" cy="112.4" r="2.1"/><circle cx="162.3" cy="112.4" r="2.1"/><circle cx="174.8" cy="112.4" r="2.1"/><circle cx="187.3" cy="112.4" r="2.1"/><circle cx="199.8" cy="112.4" r="2.1"/><circle cx="212.3" cy="112.4" r="2.1"/><circle cx="224.8" cy="112.4" r="2.1"/><circle cx="237.3" cy="112.4" r="2.1"/><circle cx="249.7" cy="112.4" r="2.1"/><circle cx="262.2" cy="112.4" r="2.1"/><circle cx="274.7" cy="112.4" r="2.1"/><circle cx="287.2" cy="112.4" r="2.1"/><circle cx="299.7" cy="112.4" r="2.1"/><circle cx="312.2" cy="112.4" r="2.1"/><circle cx="324.7" cy="112.4" r="2.1"/><circle cx="149.8" cy="124.9" r="2.1"/><circle cx="162.3" cy="124.9" r="2.1"/><circle cx="174.8" cy="124.9" r="2.1"/><circle cx="187.3" cy="124.9" r="2.1"/><circle cx="199.8" cy="124.9" r="2.1"/><circle cx="212.3" cy="124.9" r="2.1"/><circle cx="224.8" cy="124.9" r="2.1"/><circle cx="237.3" cy="124.9" r="2.1"/><circle cx="249.7" cy="124.9" r="2.1"/><circle cx="262.2" cy="124.9" r="2.1"/><circle cx="274.7" cy="124.9" r="2.1"/><circle cx="287.2" cy="124.9" r="2.1"/><circle cx="299.7" cy="124.9" r="2.1"/><circle cx="312.2" cy="124.9" r="2.1"/><circle cx="324.7" cy="124.9" r="2.1"/><circle cx="337.1" cy="124.9" r="2.1"/><circle cx="349.6" cy="124.9" r="2.1"/><circle cx="362.1" cy="124.9" r="2.1"/><circle cx="387.1" cy="124.9" r="2.1"/><circle cx="399.6" cy="124.9" r="2.1"/><circle cx="424.6" cy="124.9" r="2.1"/><circle cx="437.0" cy="124.9" r="2.1"/><circle cx="449.5" cy="124.9" r="2.1"/><circle cx="462.0" cy="124.9" r="2.1"/><circle cx="149.8" cy="137.4" r="2.1"/><circle cx="162.3" cy="137.4" r="2.1"/><circle cx="174.8" cy="137.4" r="2.1"/><circle cx="187.3" cy="137.4" r="2.1"/><circle cx="199.8" cy="137.4" r="2.1"/><circle cx="212.3" cy="137.4" r="2.1"/><circle cx="224.8" cy="137.4" r="2.1"/><circle cx="237.3" cy="137.4" r="2.1"/><circle cx="249.7" cy="137.4" r="2.1"/><circle cx="262.2" cy="137.4" r="2.1"/><circle cx="274.7" cy="137.4" r="2.1"/><circle cx="287.2" cy="137.4" r="2.1"/><circle cx="299.7" cy="137.4" r="2.1"/><circle cx="312.2" cy="137.4" r="2.1"/><circle cx="324.7" cy="137.4" r="2.1"/><circle cx="337.1" cy="137.4" r="2.1"/><circle cx="349.6" cy="137.4" r="2.1"/><circle cx="362.1" cy="137.4" r="2.1"/><circle cx="374.6" cy="137.4" r="2.1"/><circle cx="387.1" cy="137.4" r="2.1"/><circle cx="399.6" cy="137.4" r="2.1"/><circle cx="412.1" cy="137.4" r="2.1"/><circle cx="424.6" cy="137.4" r="2.1"/><circle cx="437.0" cy="137.4" r="2.1"/><circle cx="449.5" cy="137.4" r="2.1"/><circle cx="462.0" cy="137.4" r="2.1"/><circle cx="474.5" cy="137.4" r="2.1"/><circle cx="487.0" cy="137.4" r="2.1"/><circle cx="499.5" cy="137.4" r="2.1"/><circle cx="149.8" cy="149.8" r="2.1"/><circle cx="162.3" cy="149.8" r="2.1"/><circle cx="174.8" cy="149.8" r="2.1"/><circle cx="187.3" cy="149.8" r="2.1"/><circle cx="199.8" cy="149.8" r="2.1"/><circle cx="212.3" cy="149.8" r="2.1"/><circle cx="224.8" cy="149.8" r="2.1"/><circle cx="237.3" cy="149.8" r="2.1"/><circle cx="249.7" cy="149.8" r="2.1"/><circle cx="262.2" cy="149.8" r="2.1"/><circle cx="274.7" cy="149.8" r="2.1"/><circle cx="287.2" cy="149.8" r="2.1"/><circle cx="299.7" cy="149.8" r="2.1"/><circle cx="312.2" cy="149.8" r="2.1"/><circle cx="324.7" cy="149.8" r="2.1"/><circle cx="337.1" cy="149.8" r="2.1"/><circle cx="349.6" cy="149.8" r="2.1"/><circle cx="362.1" cy="149.8" r="2.1"/><circle cx="374.6" cy="149.8" r="2.1"/><circle cx="387.1" cy="149.8" r="2.1"/><circle cx="399.6" cy="149.8" r="2.1"/><circle cx="412.1" cy="149.8" r="2.1"/><circle cx="424.6" cy="149.8" r="2.1"/><circle cx="437.0" cy="149.8" r="2.1"/><circle cx="449.5" cy="149.8" r="2.1"/><circle cx="462.0" cy="149.8" r="2.1"/><circle cx="474.5" cy="149.8" r="2.1"/><circle cx="487.0" cy="149.8" r="2.1"/><circle cx="499.5" cy="149.8" r="2.1"/><circle cx="149.8" cy="162.3" r="2.1"/><circle cx="162.3" cy="162.3" r="2.1"/><circle cx="174.8" cy="162.3" r="2.1"/><circle cx="187.3" cy="162.3" r="2.1"/><circle cx="199.8" cy="162.3" r="2.1"/><circle cx="212.3" cy="162.3" r="2.1"/><circle cx="224.8" cy="162.3" r="2.1"/><circle cx="237.3" cy="162.3" r="2.1"/><circle cx="249.7" cy="162.3" r="2.1"/><circle cx="262.2" cy="162.3" r="2.1"/><circle cx="274.7" cy="162.3" r="2.1"/><circle cx="287.2" cy="162.3" r="2.1"/><circle cx="299.7" cy="162.3" r="2.1"/><circle cx="312.2" cy="162.3" r="2.1"/><circle cx="324.7" cy="162.3" r="2.1"/><circle cx="337.1" cy="162.3" r="2.1"/><circle cx="349.6" cy="162.3" r="2.1"/><circle cx="362.1" cy="162.3" r="2.1"/><circle cx="374.6" cy="162.3" r="2.1"/><circle cx="387.1" cy="162.3" r="2.1"/><circle cx="399.6" cy="162.3" r="2.1"/><circle cx="412.1" cy="162.3" r="2.1"/><circle cx="424.6" cy="162.3" r="2.1"/><circle cx="437.0" cy="162.3" r="2.1"/><circle cx="449.5" cy="162.3" r="2.1"/><circle cx="462.0" cy="162.3" r="2.1"/><circle cx="474.5" cy="162.3" r="2.1"/><circle cx="487.0" cy="162.3" r="2.1"/><circle cx="499.5" cy="162.3" r="2.1"/><circle cx="149.8" cy="174.8" r="2.1"/><circle cx="162.3" cy="174.8" r="2.1"/><circle cx="174.8" cy="174.8" r="2.1"/><circle cx="187.3" cy="174.8" r="2.1"/><circle cx="199.8" cy="174.8" r="2.1"/><circle cx="212.3" cy="174.8" r="2.1"/><circle cx="224.8" cy="174.8" r="2.1"/><circle cx="237.3" cy="174.8" r="2.1"/><circle cx="249.7" cy="174.8" r="2.1"/><circle cx="262.2" cy="174.8" r="2.1"/><circle cx="274.7" cy="174.8" r="2.1"/><circle cx="287.2" cy="174.8" r="2.1"/><circle cx="299.7" cy="174.8" r="2.1"/><circle cx="312.2" cy="174.8" r="2.1"/><circle cx="324.7" cy="174.8" r="2.1"/><circle cx="337.1" cy="174.8" r="2.1"/><circle cx="349.6" cy="174.8" r="2.1"/><circle cx="362.1" cy="174.8" r="2.1"/><circle cx="374.6" cy="174.8" r="2.1"/><circle cx="387.1" cy="174.8" r="2.1"/><circle cx="399.6" cy="174.8" r="2.1"/><circle cx="412.1" cy="174.8" r="2.1"/><circle cx="424.6" cy="174.8" r="2.1"/><circle cx="437.0" cy="174.8" r="2.1"/><circle cx="449.5" cy="174.8" r="2.1"/><circle cx="462.0" cy="174.8" r="2.1"/><circle cx="474.5" cy="174.8" r="2.1"/><circle cx="487.0" cy="174.8" r="2.1"/><circle cx="499.5" cy="174.8" r="2.1"/><circle cx="149.8" cy="187.3" r="2.1"/><circle cx="162.3" cy="187.3" r="2.1"/><circle cx="174.8" cy="187.3" r="2.1"/><circle cx="187.3" cy="187.3" r="2.1"/><circle cx="199.8" cy="187.3" r="2.1"/><circle cx="212.3" cy="187.3" r="2.1"/><circle cx="224.8" cy="187.3" r="2.1"/><circle cx="237.3" cy="187.3" r="2.1"/><circle cx="249.7" cy="187.3" r="2.1"/><circle cx="262.2" cy="187.3" r="2.1"/><circle cx="274.7" cy="187.3" r="2.1"/><circle cx="287.2" cy="187.3" r="2.1"/><circle cx="299.7" cy="187.3" r="2.1"/><circle cx="312.2" cy="187.3" r="2.1"/><circle cx="324.7" cy="187.3" r="2.1"/><circle cx="337.1" cy="187.3" r="2.1"/><circle cx="349.6" cy="187.3" r="2.1"/><circle cx="362.1" cy="187.3" r="2.1"/><circle cx="374.6" cy="187.3" r="2.1"/><circle cx="387.1" cy="187.3" r="2.1"/><circle cx="399.6" cy="187.3" r="2.1"/><circle cx="412.1" cy="187.3" r="2.1"/><circle cx="424.6" cy="187.3" r="2.1"/><circle cx="437.0" cy="187.3" r="2.1"/><circle cx="449.5" cy="187.3" r="2.1"/><circle cx="462.0" cy="187.3" r="2.1"/><circle cx="474.5" cy="187.3" r="2.1"/><circle cx="487.0" cy="187.3" r="2.1"/><circle cx="499.5" cy="187.3" r="2.1"/><circle cx="149.8" cy="199.8" r="2.1"/><circle cx="162.3" cy="199.8" r="2.1"/><circle cx="174.8" cy="199.8" r="2.1"/><circle cx="187.3" cy="199.8" r="2.1"/><circle cx="199.8" cy="199.8" r="2.1"/><circle cx="212.3" cy="199.8" r="2.1"/><circle cx="224.8" cy="199.8" r="2.1"/><circle cx="237.3" cy="199.8" r="2.1"/><circle cx="249.7" cy="199.8" r="2.1"/><circle cx="262.2" cy="199.8" r="2.1"/><circle cx="274.7" cy="199.8" r="2.1"/><circle cx="287.2" cy="199.8" r="2.1"/><circle cx="299.7" cy="199.8" r="2.1"/><circle cx="312.2" cy="199.8" r="2.1"/><circle cx="324.7" cy="199.8" r="2.1"/><circle cx="337.1" cy="199.8" r="2.1"/><circle cx="349.6" cy="199.8" r="2.1"/><circle cx="362.1" cy="199.8" r="2.1"/><circle cx="374.6" cy="199.8" r="2.1"/><circle cx="387.1" cy="199.8" r="2.1"/><circle cx="399.6" cy="199.8" r="2.1"/><circle cx="412.1" cy="199.8" r="2.1"/><circle cx="424.6" cy="199.8" r="2.1"/><circle cx="437.0" cy="199.8" r="2.1"/><circle cx="449.5" cy="199.8" r="2.1"/><circle cx="462.0" cy="199.8" r="2.1"/><circle cx="474.5" cy="199.8" r="2.1"/><circle cx="487.0" cy="199.8" r="2.1"/><circle cx="499.5" cy="199.8" r="2.1"/><circle cx="12.5" cy="212.3" r="2.1"/><circle cx="25.0" cy="212.3" r="2.1"/><circle cx="37.5" cy="212.3" r="2.1"/><circle cx="49.9" cy="212.3" r="2.1"/><circle cx="62.4" cy="212.3" r="2.1"/><circle cx="74.9" cy="212.3" r="2.1"/><circle cx="87.4" cy="212.3" r="2.1"/><circle cx="99.9" cy="212.3" r="2.1"/><circle cx="112.4" cy="212.3" r="2.1"/><circle cx="124.9" cy="212.3" r="2.1"/><circle cx="137.4" cy="212.3" r="2.1"/><circle cx="149.8" cy="212.3" r="2.1"/><circle cx="162.3" cy="212.3" r="2.1"/><circle cx="174.8" cy="212.3" r="2.1"/><circle cx="187.3" cy="212.3" r="2.1"/><circle cx="199.8" cy="212.3" r="2.1"/><circle cx="212.3" cy="212.3" r="2.1"/><circle cx="224.8" cy="212.3" r="2.1"/><circle cx="237.3" cy="212.3" r="2.1"/><circle cx="249.7" cy="212.3" r="2.1"/><circle cx="262.2" cy="212.3" r="2.1"/><circle cx="274.7" cy="212.3" r="2.1"/><circle cx="287.2" cy="212.3" r="2.1"/><circle cx="299.7" cy="212.3" r="2.1"/><circle cx="312.2" cy="212.3" r="2.1"/><circle cx="324.7" cy="212.3" r="2.1"/><circle cx="337.1" cy="212.3" r="2.1"/><circle cx="349.6" cy="212.3" r="2.1"/><circle cx="362.1" cy="212.3" r="2.1"/><circle cx="374.6" cy="212.3" r="2.1"/><circle cx="387.1" cy="212.3" r="2.1"/><circle cx="399.6" cy="212.3" r="2.1"/><circle cx="412.1" cy="212.3" r="2.1"/><circle cx="424.6" cy="212.3" r="2.1"/><circle cx="437.0" cy="212.3" r="2.1"/><circle cx="449.5" cy="212.3" r="2.1"/><circle cx="462.0" cy="212.3" r="2.1"/><circle cx="474.5" cy="212.3" r="2.1"/><circle cx="487.0" cy="212.3" r="2.1"/><circle cx="499.5" cy="212.3" r="2.1"/><circle cx="25.0" cy="224.8" r="2.1"/><circle cx="37.5" cy="224.8" r="2.1"/><circle cx="49.9" cy="224.8" r="2.1"/><circle cx="62.4" cy="224.8" r="2.1"/><circle cx="74.9" cy="224.8" r="2.1"/><circle cx="87.4" cy="224.8" r="2.1"/><circle cx="99.9" cy="224.8" r="2.1"/><circle cx="112.4" cy="224.8" r="2.1"/><circle cx="124.9" cy="224.8" r="2.1"/><circle cx="137.4" cy="224.8" r="2.1"/><circle cx="149.8" cy="224.8" r="2.1"/><circle cx="162.3" cy="224.8" r="2.1"/><circle cx="174.8" cy="224.8" r="2.1"/><circle cx="187.3" cy="224.8" r="2.1"/><circle cx="199.8" cy="224.8" r="2.1"/><circle cx="212.3" cy="224.8" r="2.1"/><circle cx="224.8" cy="224.8" r="2.1"/><circle cx="237.3" cy="224.8" r="2.1"/><circle cx="249.7" cy="224.8" r="2.1"/><circle cx="262.2" cy="224.8" r="2.1"/><circle cx="274.7" cy="224.8" r="2.1"/><circle cx="287.2" cy="224.8" r="2.1"/><circle cx="299.7" cy="224.8" r="2.1"/><circle cx="312.2" cy="224.8" r="2.1"/><circle cx="324.7" cy="224.8" r="2.1"/><circle cx="337.1" cy="224.8" r="2.1"/><circle cx="349.6" cy="224.8" r="2.1"/><circle cx="362.1" cy="224.8" r="2.1"/><circle cx="374.6" cy="224.8" r="2.1"/><circle cx="387.1" cy="224.8" r="2.1"/><circle cx="399.6" cy="224.8" r="2.1"/><circle cx="412.1" cy="224.8" r="2.1"/><circle cx="424.6" cy="224.8" r="2.1"/><circle cx="437.0" cy="224.8" r="2.1"/><circle cx="449.5" cy="224.8" r="2.1"/><circle cx="462.0" cy="224.8" r="2.1"/><circle cx="474.5" cy="224.8" r="2.1"/><circle cx="487.0" cy="224.8" r="2.1"/><circle cx="499.5" cy="224.8" r="2.1"/><circle cx="37.5" cy="237.3" r="2.1"/><circle cx="49.9" cy="237.3" r="2.1"/><circle cx="62.4" cy="237.3" r="2.1"/><circle cx="74.9" cy="237.3" r="2.1"/><circle cx="87.4" cy="237.3" r="2.1"/><circle cx="99.9" cy="237.3" r="2.1"/><circle cx="112.4" cy="237.3" r="2.1"/><circle cx="124.9" cy="237.3" r="2.1"/><circle cx="137.4" cy="237.3" r="2.1"/><circle cx="149.8" cy="237.3" r="2.1"/><circle cx="162.3" cy="237.3" r="2.1"/><circle cx="174.8" cy="237.3" r="2.1"/><circle cx="187.3" cy="237.3" r="2.1"/><circle cx="199.8" cy="237.3" r="2.1"/><circle cx="212.3" cy="237.3" r="2.1"/><circle cx="224.8" cy="237.3" r="2.1"/><circle cx="237.3" cy="237.3" r="2.1"/><circle cx="249.7" cy="237.3" r="2.1"/><circle cx="262.2" cy="237.3" r="2.1"/><circle cx="274.7" cy="237.3" r="2.1"/><circle cx="287.2" cy="237.3" r="2.1"/><circle cx="299.7" cy="237.3" r="2.1"/><circle cx="312.2" cy="237.3" r="2.1"/><circle cx="324.7" cy="237.3" r="2.1"/><circle cx="337.1" cy="237.3" r="2.1"/><circle cx="349.6" cy="237.3" r="2.1"/><circle cx="362.1" cy="237.3" r="2.1"/><circle cx="374.6" cy="237.3" r="2.1"/><circle cx="387.1" cy="237.3" r="2.1"/><circle cx="399.6" cy="237.3" r="2.1"/><circle cx="412.1" cy="237.3" r="2.1"/><circle cx="424.6" cy="237.3" r="2.1"/><circle cx="437.0" cy="237.3" r="2.1"/><circle cx="449.5" cy="237.3" r="2.1"/><circle cx="462.0" cy="237.3" r="2.1"/><circle cx="474.5" cy="237.3" r="2.1"/><circle cx="487.0" cy="237.3" r="2.1"/><circle cx="499.5" cy="237.3" r="2.1"/><circle cx="512.0" cy="237.3" r="2.1"/><circle cx="49.9" cy="249.7" r="2.1"/><circle cx="62.4" cy="249.7" r="2.1"/><circle cx="74.9" cy="249.7" r="2.1"/><circle cx="87.4" cy="249.7" r="2.1"/><circle cx="99.9" cy="249.7" r="2.1"/><circle cx="112.4" cy="249.7" r="2.1"/><circle cx="124.9" cy="249.7" r="2.1"/><circle cx="137.4" cy="249.7" r="2.1"/><circle cx="149.8" cy="249.7" r="2.1"/><circle cx="162.3" cy="249.7" r="2.1"/><circle cx="174.8" cy="249.7" r="2.1"/><circle cx="187.3" cy="249.7" r="2.1"/><circle cx="199.8" cy="249.7" r="2.1"/><circle cx="212.3" cy="249.7" r="2.1"/><circle cx="224.8" cy="249.7" r="2.1"/><circle cx="237.3" cy="249.7" r="2.1"/><circle cx="249.7" cy="249.7" r="2.1"/><circle cx="262.2" cy="249.7" r="2.1"/><circle cx="274.7" cy="249.7" r="2.1"/><circle cx="287.2" cy="249.7" r="2.1"/><circle cx="299.7" cy="249.7" r="2.1"/><circle cx="312.2" cy="249.7" r="2.1"/><circle cx="324.7" cy="249.7" r="2.1"/><circle cx="337.1" cy="249.7" r="2.1"/><circle cx="349.6" cy="249.7" r="2.1"/><circle cx="362.1" cy="249.7" r="2.1"/><circle cx="374.6" cy="249.7" r="2.1"/><circle cx="387.1" cy="249.7" r="2.1"/><circle cx="399.6" cy="249.7" r="2.1"/><circle cx="412.1" cy="249.7" r="2.1"/><circle cx="424.6" cy="249.7" r="2.1"/><circle cx="437.0" cy="249.7" r="2.1"/><circle cx="449.5" cy="249.7" r="2.1"/><circle cx="462.0" cy="249.7" r="2.1"/><circle cx="474.5" cy="249.7" r="2.1"/><circle cx="487.0" cy="249.7" r="2.1"/><circle cx="499.5" cy="249.7" r="2.1"/><circle cx="512.0" cy="249.7" r="2.1"/><circle cx="62.4" cy="262.2" r="2.1"/><circle cx="74.9" cy="262.2" r="2.1"/><circle cx="87.4" cy="262.2" r="2.1"/><circle cx="99.9" cy="262.2" r="2.1"/><circle cx="112.4" cy="262.2" r="2.1"/><circle cx="124.9" cy="262.2" r="2.1"/><circle cx="137.4" cy="262.2" r="2.1"/><circle cx="149.8" cy="262.2" r="2.1"/><circle cx="162.3" cy="262.2" r="2.1"/><circle cx="174.8" cy="262.2" r="2.1"/><circle cx="187.3" cy="262.2" r="2.1"/><circle cx="199.8" cy="262.2" r="2.1"/><circle cx="212.3" cy="262.2" r="2.1"/><circle cx="224.8" cy="262.2" r="2.1"/><circle cx="237.3" cy="262.2" r="2.1"/><circle cx="249.7" cy="262.2" r="2.1"/><circle cx="262.2" cy="262.2" r="2.1"/><circle cx="274.7" cy="262.2" r="2.1"/><circle cx="287.2" cy="262.2" r="2.1"/><circle cx="299.7" cy="262.2" r="2.1"/><circle cx="312.2" cy="262.2" r="2.1"/><circle cx="324.7" cy="262.2" r="2.1"/><circle cx="337.1" cy="262.2" r="2.1"/><circle cx="349.6" cy="262.2" r="2.1"/><circle cx="362.1" cy="262.2" r="2.1"/><circle cx="374.6" cy="262.2" r="2.1"/><circle cx="387.1" cy="262.2" r="2.1"/><circle cx="399.6" cy="262.2" r="2.1"/><circle cx="412.1" cy="262.2" r="2.1"/><circle cx="424.6" cy="262.2" r="2.1"/><circle cx="437.0" cy="262.2" r="2.1"/><circle cx="449.5" cy="262.2" r="2.1"/><circle cx="462.0" cy="262.2" r="2.1"/><circle cx="474.5" cy="262.2" r="2.1"/><circle cx="487.0" cy="262.2" r="2.1"/><circle cx="499.5" cy="262.2" r="2.1"/><circle cx="512.0" cy="262.2" r="2.1"/><circle cx="74.9" cy="274.7" r="2.1"/><circle cx="87.4" cy="274.7" r="2.1"/><circle cx="99.9" cy="274.7" r="2.1"/><circle cx="112.4" cy="274.7" r="2.1"/><circle cx="124.9" cy="274.7" r="2.1"/><circle cx="137.4" cy="274.7" r="2.1"/><circle cx="149.8" cy="274.7" r="2.1"/><circle cx="162.3" cy="274.7" r="2.1"/><circle cx="174.8" cy="274.7" r="2.1"/><circle cx="187.3" cy="274.7" r="2.1"/><circle cx="199.8" cy="274.7" r="2.1"/><circle cx="212.3" cy="274.7" r="2.1"/><circle cx="224.8" cy="274.7" r="2.1"/><circle cx="237.3" cy="274.7" r="2.1"/><circle cx="249.7" cy="274.7" r="2.1"/><circle cx="262.2" cy="274.7" r="2.1"/><circle cx="274.7" cy="274.7" r="2.1"/><circle cx="287.2" cy="274.7" r="2.1"/><circle cx="299.7" cy="274.7" r="2.1"/><circle cx="312.2" cy="274.7" r="2.1"/><circle cx="324.7" cy="274.7" r="2.1"/><circle cx="337.1" cy="274.7" r="2.1"/><circle cx="349.6" cy="274.7" r="2.1"/><circle cx="362.1" cy="274.7" r="2.1"/><circle cx="374.6" cy="274.7" r="2.1"/><circle cx="387.1" cy="274.7" r="2.1"/><circle cx="399.6" cy="274.7" r="2.1"/><circle cx="412.1" cy="274.7" r="2.1"/><circle cx="424.6" cy="274.7" r="2.1"/><circle cx="437.0" cy="274.7" r="2.1"/><circle cx="449.5" cy="274.7" r="2.1"/><circle cx="462.0" cy="274.7" r="2.1"/><circle cx="474.5" cy="274.7" r="2.1"/><circle cx="487.0" cy="274.7" r="2.1"/><circle cx="499.5" cy="274.7" r="2.1"/><circle cx="512.0" cy="274.7" r="2.1"/><circle cx="74.9" cy="287.2" r="2.1"/><circle cx="87.4" cy="287.2" r="2.1"/><circle cx="99.9" cy="287.2" r="2.1"/><circle cx="112.4" cy="287.2" r="2.1"/><circle cx="124.9" cy="287.2" r="2.1"/><circle cx="137.4" cy="287.2" r="2.1"/><circle cx="149.8" cy="287.2" r="2.1"/><circle cx="162.3" cy="287.2" r="2.1"/><circle cx="174.8" cy="287.2" r="2.1"/><circle cx="187.3" cy="287.2" r="2.1"/><circle cx="199.8" cy="287.2" r="2.1"/><circle cx="212.3" cy="287.2" r="2.1"/><circle cx="224.8" cy="287.2" r="2.1"/><circle cx="237.3" cy="287.2" r="2.1"/><circle cx="249.7" cy="287.2" r="2.1"/><circle cx="262.2" cy="287.2" r="2.1"/><circle cx="274.7" cy="287.2" r="2.1"/><circle cx="287.2" cy="287.2" r="2.1"/><circle cx="299.7" cy="287.2" r="2.1"/><circle cx="312.2" cy="287.2" r="2.1"/><circle cx="324.7" cy="287.2" r="2.1"/><circle cx="337.1" cy="287.2" r="2.1"/><circle cx="349.6" cy="287.2" r="2.1"/><circle cx="362.1" cy="287.2" r="2.1"/><circle cx="374.6" cy="287.2" r="2.1"/><circle cx="387.1" cy="287.2" r="2.1"/><circle cx="399.6" cy="287.2" r="2.1"/><circle cx="412.1" cy="287.2" r="2.1"/><circle cx="424.6" cy="287.2" r="2.1"/><circle cx="437.0" cy="287.2" r="2.1"/><circle cx="449.5" cy="287.2" r="2.1"/><circle cx="462.0" cy="287.2" r="2.1"/><circle cx="474.5" cy="287.2" r="2.1"/><circle cx="487.0" cy="287.2" r="2.1"/><circle cx="499.5" cy="287.2" r="2.1"/><circle cx="87.4" cy="299.7" r="2.1"/><circle cx="99.9" cy="299.7" r="2.1"/><circle cx="112.4" cy="299.7" r="2.1"/><circle cx="124.9" cy="299.7" r="2.1"/><circle cx="137.4" cy="299.7" r="2.1"/><circle cx="149.8" cy="299.7" r="2.1"/><circle cx="162.3" cy="299.7" r="2.1"/><circle cx="174.8" cy="299.7" r="2.1"/><circle cx="187.3" cy="299.7" r="2.1"/><circle cx="199.8" cy="299.7" r="2.1"/><circle cx="212.3" cy="299.7" r="2.1"/><circle cx="224.8" cy="299.7" r="2.1"/><circle cx="237.3" cy="299.7" r="2.1"/><circle cx="249.7" cy="299.7" r="2.1"/><circle cx="262.2" cy="299.7" r="2.1"/><circle cx="274.7" cy="299.7" r="2.1"/><circle cx="287.2" cy="299.7" r="2.1"/><circle cx="299.7" cy="299.7" r="2.1"/><circle cx="312.2" cy="299.7" r="2.1"/><circle cx="324.7" cy="299.7" r="2.1"/><circle cx="337.1" cy="299.7" r="2.1"/><circle cx="349.6" cy="299.7" r="2.1"/><circle cx="362.1" cy="299.7" r="2.1"/><circle cx="374.6" cy="299.7" r="2.1"/><circle cx="387.1" cy="299.7" r="2.1"/><circle cx="399.6" cy="299.7" r="2.1"/><circle cx="412.1" cy="299.7" r="2.1"/><circle cx="424.6" cy="299.7" r="2.1"/><circle cx="437.0" cy="299.7" r="2.1"/><circle cx="449.5" cy="299.7" r="2.1"/><circle cx="462.0" cy="299.7" r="2.1"/><circle cx="474.5" cy="299.7" r="2.1"/><circle cx="487.0" cy="299.7" r="2.1"/><circle cx="499.5" cy="299.7" r="2.1"/><circle cx="87.4" cy="312.2" r="2.1"/><circle cx="99.9" cy="312.2" r="2.1"/><circle cx="112.4" cy="312.2" r="2.1"/><circle cx="124.9" cy="312.2" r="2.1"/><circle cx="137.4" cy="312.2" r="2.1"/><circle cx="149.8" cy="312.2" r="2.1"/><circle cx="162.3" cy="312.2" r="2.1"/><circle cx="212.3" cy="312.2" r="2.1"/><circle cx="224.8" cy="312.2" r="2.1"/><circle cx="237.3" cy="312.2" r="2.1"/><circle cx="249.7" cy="312.2" r="2.1"/><circle cx="262.2" cy="312.2" r="2.1"/><circle cx="274.7" cy="312.2" r="2.1"/><circle cx="287.2" cy="312.2" r="2.1"/><circle cx="299.7" cy="312.2" r="2.1"/><circle cx="312.2" cy="312.2" r="2.1"/><circle cx="324.7" cy="312.2" r="2.1"/><circle cx="337.1" cy="312.2" r="2.1"/><circle cx="349.6" cy="312.2" r="2.1"/><circle cx="362.1" cy="312.2" r="2.1"/><circle cx="374.6" cy="312.2" r="2.1"/><circle cx="387.1" cy="312.2" r="2.1"/><circle cx="399.6" cy="312.2" r="2.1"/><circle cx="412.1" cy="312.2" r="2.1"/><circle cx="424.6" cy="312.2" r="2.1"/><circle cx="437.0" cy="312.2" r="2.1"/><circle cx="449.5" cy="312.2" r="2.1"/><circle cx="462.0" cy="312.2" r="2.1"/><circle cx="474.5" cy="312.2" r="2.1"/><circle cx="487.0" cy="312.2" r="2.1"/><circle cx="499.5" cy="312.2" r="2.1"/><circle cx="99.9" cy="324.7" r="2.1"/><circle cx="112.4" cy="324.7" r="2.1"/><circle cx="124.9" cy="324.7" r="2.1"/><circle cx="137.4" cy="324.7" r="2.1"/><circle cx="149.8" cy="324.7" r="2.1"/><circle cx="224.8" cy="324.7" r="2.1"/><circle cx="237.3" cy="324.7" r="2.1"/><circle cx="249.7" cy="324.7" r="2.1"/><circle cx="262.2" cy="324.7" r="2.1"/><circle cx="274.7" cy="324.7" r="2.1"/><circle cx="287.2" cy="324.7" r="2.1"/><circle cx="299.7" cy="324.7" r="2.1"/><circle cx="312.2" cy="324.7" r="2.1"/><circle cx="324.7" cy="324.7" r="2.1"/><circle cx="337.1" cy="324.7" r="2.1"/><circle cx="349.6" cy="324.7" r="2.1"/><circle cx="362.1" cy="324.7" r="2.1"/><circle cx="374.6" cy="324.7" r="2.1"/><circle cx="387.1" cy="324.7" r="2.1"/><circle cx="399.6" cy="324.7" r="2.1"/><circle cx="412.1" cy="324.7" r="2.1"/><circle cx="424.6" cy="324.7" r="2.1"/><circle cx="437.0" cy="324.7" r="2.1"/><circle cx="449.5" cy="324.7" r="2.1"/><circle cx="462.0" cy="324.7" r="2.1"/><circle cx="124.9" cy="337.1" r="2.1"/><circle cx="137.4" cy="337.1" r="2.1"/><circle cx="237.3" cy="337.1" r="2.1"/><circle cx="249.7" cy="337.1" r="2.1"/><circle cx="262.2" cy="337.1" r="2.1"/><circle cx="274.7" cy="337.1" r="2.1"/><circle cx="287.2" cy="337.1" r="2.1"/><circle cx="299.7" cy="337.1" r="2.1"/><circle cx="312.2" cy="337.1" r="2.1"/><circle cx="324.7" cy="337.1" r="2.1"/><circle cx="337.1" cy="337.1" r="2.1"/><circle cx="349.6" cy="337.1" r="2.1"/><circle cx="362.1" cy="337.1" r="2.1"/><circle cx="374.6" cy="337.1" r="2.1"/><circle cx="387.1" cy="337.1" r="2.1"/><circle cx="399.6" cy="337.1" r="2.1"/><circle cx="412.1" cy="337.1" r="2.1"/><circle cx="424.6" cy="337.1" r="2.1"/><circle cx="437.0" cy="337.1" r="2.1"/><circle cx="449.5" cy="337.1" r="2.1"/><circle cx="462.0" cy="337.1" r="2.1"/><circle cx="249.7" cy="349.6" r="2.1"/><circle cx="262.2" cy="349.6" r="2.1"/><circle cx="274.7" cy="349.6" r="2.1"/><circle cx="287.2" cy="349.6" r="2.1"/><circle cx="299.7" cy="349.6" r="2.1"/><circle cx="312.2" cy="349.6" r="2.1"/><circle cx="324.7" cy="349.6" r="2.1"/><circle cx="337.1" cy="349.6" r="2.1"/><circle cx="349.6" cy="349.6" r="2.1"/><circle cx="362.1" cy="349.6" r="2.1"/><circle cx="374.6" cy="349.6" r="2.1"/><circle cx="387.1" cy="349.6" r="2.1"/><circle cx="399.6" cy="349.6" r="2.1"/><circle cx="412.1" cy="349.6" r="2.1"/><circle cx="424.6" cy="349.6" r="2.1"/><circle cx="437.0" cy="349.6" r="2.1"/><circle cx="449.5" cy="349.6" r="2.1"/><circle cx="249.7" cy="362.1" r="2.1"/><circle cx="262.2" cy="362.1" r="2.1"/><circle cx="274.7" cy="362.1" r="2.1"/><circle cx="287.2" cy="362.1" r="2.1"/><circle cx="299.7" cy="362.1" r="2.1"/><circle cx="312.2" cy="362.1" r="2.1"/><circle cx="324.7" cy="362.1" r="2.1"/><circle cx="337.1" cy="362.1" r="2.1"/><circle cx="349.6" cy="362.1" r="2.1"/><circle cx="362.1" cy="362.1" r="2.1"/><circle cx="374.6" cy="362.1" r="2.1"/><circle cx="387.1" cy="362.1" r="2.1"/><circle cx="412.1" cy="362.1" r="2.1"/><circle cx="424.6" cy="362.1" r="2.1"/><circle cx="262.2" cy="374.6" r="2.1"/><circle cx="274.7" cy="374.6" r="2.1"/><circle cx="287.2" cy="374.6" r="2.1"/><circle cx="299.7" cy="374.6" r="2.1"/><circle cx="312.2" cy="374.6" r="2.1"/><circle cx="324.7" cy="374.6" r="2.1"/><circle cx="337.1" cy="374.6" r="2.1"/><circle cx="349.6" cy="374.6" r="2.1"/><circle cx="362.1" cy="374.6" r="2.1"/><circle cx="374.6" cy="374.6" r="2.1"/><circle cx="387.1" cy="374.6" r="2.1"/><circle cx="399.6" cy="374.6" r="2.1"/><circle cx="262.2" cy="387.1" r="2.1"/><circle cx="274.7" cy="387.1" r="2.1"/><circle cx="287.2" cy="387.1" r="2.1"/><circle cx="299.7" cy="387.1" r="2.1"/><circle cx="312.2" cy="387.1" r="2.1"/><circle cx="324.7" cy="387.1" r="2.1"/><circle cx="337.1" cy="387.1" r="2.1"/><circle cx="349.6" cy="387.1" r="2.1"/><circle cx="362.1" cy="387.1" r="2.1"/><circle cx="374.6" cy="387.1" r="2.1"/><circle cx="274.7" cy="399.6" r="2.1"/><circle cx="287.2" cy="399.6" r="2.1"/><circle cx="299.7" cy="399.6" r="2.1"/><circle cx="312.2" cy="399.6" r="2.1"/><circle cx="324.7" cy="399.6" r="2.1"/><circle cx="337.1" cy="399.6" r="2.1"/><circle cx="349.6" cy="399.6" r="2.1"/><circle cx="362.1" cy="399.6" r="2.1"/><circle cx="374.6" cy="399.6" r="2.1"/><circle cx="287.2" cy="412.1" r="2.1"/><circle cx="299.7" cy="412.1" r="2.1"/><circle cx="312.2" cy="412.1" r="2.1"/><circle cx="324.7" cy="412.1" r="2.1"/><circle cx="337.1" cy="412.1" r="2.1"/><circle cx="349.6" cy="412.1" r="2.1"/><circle cx="362.1" cy="412.1" r="2.1"/><circle cx="287.2" cy="424.6" r="2.1"/><circle cx="299.7" cy="424.6" r="2.1"/><circle cx="312.2" cy="424.6" r="2.1"/><circle cx="324.7" cy="424.6" r="2.1"/><circle cx="337.1" cy="424.6" r="2.1"/><circle cx="349.6" cy="424.6" r="2.1"/><circle cx="287.2" cy="437.0" r="2.1"/><circle cx="299.7" cy="437.0" r="2.1"/><circle cx="312.2" cy="437.0" r="2.1"/><circle cx="324.7" cy="437.0" r="2.1"/><circle cx="337.1" cy="437.0" r="2.1"/><circle cx="349.6" cy="437.0" r="2.1"/><circle cx="362.1" cy="437.0" r="2.1"/><circle cx="299.7" cy="449.5" r="2.1"/><circle cx="312.2" cy="449.5" r="2.1"/><circle cx="324.7" cy="449.5" r="2.1"/><circle cx="337.1" cy="449.5" r="2.1"/><circle cx="349.6" cy="449.5" r="2.1"/><circle cx="362.1" cy="449.5" r="2.1"/><circle cx="299.7" cy="462.0" r="2.1"/><circle cx="312.2" cy="462.0" r="2.1"/><circle cx="324.7" cy="462.0" r="2.1"/><circle cx="337.1" cy="462.0" r="2.1"/><circle cx="349.6" cy="462.0" r="2.1"/><circle cx="362.1" cy="462.0" r="2.1"/><circle cx="324.7" cy="474.5" r="2.1"/><circle cx="337.1" cy="474.5" r="2.1"/><circle cx="349.6" cy="474.5" r="2.1"/><circle cx="362.1" cy="474.5" r="2.1"/><circle cx="362.1" cy="487.0" r="2.1"/></g><g class="city"><circle class="pulse" cx="446.9" cy="311.8" r="19.3"/><circle class="core" cx="446.9" cy="311.8" r="5"/><text x="460.9" y="315.8" text-anchor="start"><tspan class="n">587</tspan><tspan x="460.9" dy="15">Houston</tspan></text></g><g class="city"><circle class="pulse" cx="384.3" cy="171.2" r="21.2"/><circle class="core" cx="384.3" cy="171.2" r="5"/><text x="398.3" y="167.2" text-anchor="start"><tspan class="n">760</tspan><tspan x="398.3" dy="15">Dallas-Fort Worth</tspan></text></g><g class="city"><circle class="pulse" cx="353.0" cy="288.2" r="15.2"/><circle class="core" cx="353.0" cy="288.2" r="5"/><text x="367.0" y="278.2" text-anchor="start"><tspan class="n">277</tspan><tspan x="367.0" dy="15">Austin</tspan></text></g><g class="city"><circle class="pulse" cx="323.2" cy="327.5" r="13.8"/><circle class="core" cx="323.2" cy="327.5" r="5"/><text x="309.2" y="337.5" text-anchor="end"><tspan class="n">202</tspan><tspan x="309.2" dy="15">San Antonio</tspan></text></g></svg></figure><div>
+<div class="modes" role="group" aria-label="Comparison unit"><button id="nums" aria-pressed="true">Advertisers</button><button id="shareMode" aria-pressed="false">Share of sites checked</button></div>
+<table id="grid" aria-label="Google advertisers by Texas metro and industry"><thead><tr><th scope="col">Metro</th><th scope="col">HVAC</th><th scope="col">Plumbing</th><th scope="col">Roofing</th><th scope="col">Dental</th></tr></thead>
+<tbody><tr><th scope="row">Dallas-Fort Worth</th><td><a class="hg-c" href="#explore" data-metro="dfw" data-trade="hvac" aria-label="Dallas-Fort Worth, HVAC, 76 advertisers of 274 checked. Choose for sample"><b>76</b><span>27.7%</span><i style="width:27.7%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="dfw" data-trade="plumbing" aria-label="Dallas-Fort Worth, Plumbing, 74 advertisers of 386 checked. Choose for sample"><b>74</b><span>19.2%</span><i style="width:19.2%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="dfw" data-trade="roofing" aria-label="Dallas-Fort Worth, Roofing, 86 advertisers of 635 checked. Choose for sample"><b>86</b><span>13.5%</span><i style="width:13.5%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="dfw" data-trade="dental" aria-label="Dallas-Fort Worth, Dental, 524 advertisers of 1677 checked. Choose for sample"><b>524</b><span>31.2%</span><i style="width:31.2%"></i></a></td></tr><tr><th scope="row">Houston</th><td><a class="hg-c" href="#explore" data-metro="houston" data-trade="hvac" aria-label="Houston, HVAC, 53 advertisers of 263 checked. Choose for sample"><b>53</b><span>20.2%</span><i style="width:20.2%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="houston" data-trade="plumbing" aria-label="Houston, Plumbing, 49 advertisers of 403 checked. Choose for sample"><b>49</b><span>12.2%</span><i style="width:12.2%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="houston" data-trade="roofing" aria-label="Houston, Roofing, 46 advertisers of 344 checked. Choose for sample"><b>46</b><span>13.4%</span><i style="width:13.4%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="houston" data-trade="dental" aria-label="Houston, Dental, 439 advertisers of 1314 checked. Choose for sample"><b>439</b><span>33.4%</span><i style="width:33.4%"></i></a></td></tr><tr><th scope="row">Austin</th><td><a class="hg-c" href="#explore" data-metro="austin" data-trade="hvac" aria-label="Austin, HVAC, 35 advertisers of 97 checked. Choose for sample"><b>35</b><span>36.1%</span><i style="width:36.1%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="austin" data-trade="plumbing" aria-label="Austin, Plumbing, 18 advertisers of 72 checked. Choose for sample"><b>18</b><span>25.0%</span><i style="width:25.0%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="austin" data-trade="roofing" aria-label="Austin, Roofing, 30 advertisers of 135 checked. Choose for sample"><b>30</b><span>22.2%</span><i style="width:22.2%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="austin" data-trade="dental" aria-label="Austin, Dental, 194 advertisers of 470 checked. Choose for sample"><b>194</b><span>41.3%</span><i style="width:41.3%"></i></a></td></tr><tr><th scope="row">San Antonio</th><td><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="hvac" aria-label="San Antonio, HVAC, 27 advertisers of 80 checked. Choose for sample"><b>27</b><span>33.8%</span><i style="width:33.8%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="plumbing" aria-label="San Antonio, Plumbing, 20 advertisers of 84 checked. Choose for sample"><b>20</b><span>23.8%</span><i style="width:23.8%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="roofing" aria-label="San Antonio, Roofing, 25 advertisers of 117 checked. Choose for sample"><b>25</b><span>21.4%</span><i style="width:21.4%"></i></a></td><td><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="dental" aria-label="San Antonio, Dental, 130 advertisers of 401 checked. Choose for sample"><b>130</b><span>32.4%</span><i style="width:32.4%"></i></a></td></tr></tbody></table><p id="comparison" aria-live="polite"></p>
+<p class="small">Each bar shows the share of checked sites with ad activity. These are study counts. We confirm sample availability separately.</p>
+</div></div></div></section>
+<section class="wrap section request" id="explore">
+<div><p class="kicker">03 &nbsp; / &nbsp; Free sample</p><h2>Which territory<br>fits your agency?</h2>
+<p class="lede">Tell us where you can take a new client. We’ll check coverage and email up to three matching briefs for free.</p>
+<p>Each includes a business name, website, dated ad evidence, a mobile homepage observation and a question to ask. Some ads have text previews only.</p>
+<p class="small">No client list needed. Keep client names and personal details out of your request.</p></div>
+<form id="area"><div class="inputs">
+<label>Texas metro<select id="metro"><option value="austin">Austin</option><option value="dfw">Dallas–Fort Worth</option><option value="houston">Houston</option><option value="san_antonio">San Antonio</option></select></label>
+<label>Industry<select id="trade"><option value="roofing">Roofing</option><option value="hvac">HVAC</option><option value="plumbing">Plumbing</option><option value="dental">Dental</option></select></label></div>
+<output id="coverage" aria-live="polite">Choose a metro and industry</output>
+<label>City, ZIP or specialty (optional)<input maxlength="140" id="focus" placeholder="e.g. Round Rock, 78664, storm damage" autocomplete="off"></label>
+<div class="actions"><a class="btn" id="request" href="mailto:mo@localadwatch.app">Open email request <span aria-hidden="true">↗</span></a><button type="button" class="link" id="copy">Copy request</button></div>
+<p id="response" role="status">Review and send from your email app. Nothing is submitted here.</p>
 <textarea id="draft" readonly hidden aria-label="Sample request"></textarea>
-</form>
-</div></section>
+<p class="small">Prefer to write directly? <a href="mailto:mo@localadwatch.app">mo@localadwatch.app</a></p>
+</form></section>
+<section class="wrap details" id="faq"><div><p class="kicker">04 &nbsp; / &nbsp; Research notes</p><h2 style="margin-top:15px">How it works</h2></div>
+<div id="data"><details><summary>How do you choose the businesses?</summary><p>We compare business websites with records in the <a href="https://adstransparency.google.com/">Google Ads Transparency Center</a>. We count each website once and use the listed business location for territory matching. That address does not establish where the ads appeared.</p><p>Before including a brief, we check the business identity, the ad and the mobile homepage. We hold ambiguous matches back for review.</p></details>
+<details><summary>What happens after my free sample?</summary><p>Tell us which businesses you’d consider approaching and why. If you’d like more, we’ll check the remaining matches, agree on exclusions and confirm the price and delivery date before you decide. A sample carries no purchase obligation.</p></details>
+<details><summary>Can I exclude existing clients?</summary><p>Yes. Start with open ZIPs or towns. We can discuss exclusions, service areas and branches in a reply. A business appearing in this research is not a claim that it wants a new agency.</p></details>
+<details><summary>What can the data tell me?</summary><p>We can document the ad and what a phone-sized browser displayed. We cannot verify ad spend, who manages a campaign, the actual landing page, or how often visitors become customers. Offers and schedules can change.</p>
+<h3>Mobile homepage checks</h3><p>Separate December 15–16 checks across trades. Page size and load time each use the sites with a measurement available.</p><ul class="stats"><li>Over 5 MiB · 1,191 measured<b>26%</b></li><li>10+ seconds · 1,193 measured<b>31%</b></li></ul>
+<p>Across the main sample, we found no visible call tracking signal on 1,077 sites. Some systems are invisible to this check.</p></details>
+<details><summary>Which contact details are available?</summary><p>Briefs identify a business and its website. Public business phone numbers and general email addresses vary. A listed email does not establish mailbox delivery.</p><h3>Listed business contacts</h3><p>Across 1,826 advertiser websites in the December 15 study</p><ul class="stats"><li>Phone and email<b>452</b></li><li>Phone only<b>1,333</b></li><li>Email only<b>5</b></li><li>Neither listed<b>36</b></li></ul></details>
+<details><summary>Which advertisers appeared recently?</summary><p>For 51 businesses, the earliest ad returned by our search was first shown within the 30-day window. Here are 14 examples from the snapshot. A first appearance in the results cannot establish a campaign launch date.</p><ul class="feed"><li><span class="dot"></span><div><b>Dental practice</b><span>Richardson, TX</span></div><em>First shown 14 Dec</em></li><li><span class="dot"></span><div><b>HVAC business</b><span>Austin, TX</span></div><em>First shown 10 Dec</em></li><li><span class="dot"></span><div><b>Plumbing business</b><span>Round Rock, TX</span></div><em>First shown 10 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 10 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Arlington, TX</span></div><em>First shown 9 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Grapevine, TX</span></div><em>First shown 8 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Garland, TX</span></div><em>First shown 8 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Spring, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Dallas, TX</span></div><em>First shown 2 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Pasadena, TX</span></div><em>First shown 2 Dec</em></li><li><span class="dot"></span><div><b>HVAC business</b><span>San Antonio, TX</span></div><em>First shown 2 Dec</em></li></ul></details></div>
+</section></main>
+<footer><div class="wrap"><div><a class="brand" href="#top">Local Ad Watch ↑</a><p>Independent research for agencies. No affiliation with Google.</p></div><a href="mailto:mo@localadwatch.app">mo@localadwatch.app</a></div></footer>
 <script>
-(() => {
- const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Chicago'}).format(new Date());
- const examples=[
- ['Murphy','$90 limited emergency exam and X-rays.','The chat window offered help with emergencies and finding an appointment.','When a patient asks about the $90 exam in chat, how quickly can your team confirm a slot?'],
- ['Bedford','$150 new-patient promotion.','The homepage showed a December 19–27 closure alongside a booking button.','How will you handle requests for the $150 offer while the office is closed?'],
-
- ['Cypress','Same-day visits for patients in pain.','The homepage showed a Book Online button and a $500 orthodontic down payment.','Can a patient in pain go straight to urgent scheduling without going through orthodontic offers?']
- ];
- if(today>'2026-12-27' || today<'2026-12-16'){
-   examples[1]=['DeSoto','$89 new-patient exam and X-rays.','The homepage emphasized transparent pricing and showed Book and Call options.','What do callers want to know about the $89 package before choosing a time?'];
+(()=>{
+'use strict';
+const el=id=>document.getElementById(id);
+const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Chicago'}).format(new Date());
+const notes={
+ roofing:[
+ ['Austin','austin',el('exAd').textContent,el('exHome').textContent,el('exAsk').textContent],
+ ['Dallas','dfw','The ad compared three commercial roof materials, TPO, EPDM and PVC.','The first screen emphasized keeping a home safe and dry, with a 24-hour phone number.','How does a property manager reach the commercial roofing team on the first call?'],
+ ['San Antonio','san_antonio','The ad introduced a locally owned San Antonio roofing business.','A monthly price from $59.99 appeared above the call button, with storm inspection and chat options below.','How do you tell a financing inquiry from a request for a storm inspection?']],
+ hvac:[
+ ['Addison','dfw','An AC contractor offered an online quote in 60 seconds without a home visit.','Instant HVAC Quote and Schedule Service appeared together on the first screen.','Can you tell which service appointments began with an instant quote?'],
+ ['Austin','austin','An HVAC company offered a free service call with a repair.','Request Service, Financing and Customer Portal appeared above the main heading.','How does your dispatcher know the customer saw the free service call offer?'],
+ ['Fort Worth','dfw','The ad promoted flat-rate pricing for furnace installation, replacement and repair.','A seasonal offer covered the page and a chat prompt asked about plumbing, AC or heating.','How does a furnace repair request get from the chat to the right technician?']],
+ plumbing:[
+ ['San Antonio','san_antonio','A plumber offered round-the-clock leak repairs with no trip charge.','The homepage offered a free estimate for a business handling both plumbing and HVAC.','When callers ask about the free estimate, how do you explain what a leak diagnosis costs?'],
+ ['Houston','houston','The ad offered 5% off drain cleaning and mentioned same-day estimates.','Homeowners and commercial customers saw the same Request Service button.','How does the team know which online bookings qualify for the drain cleaning discount?'],
+ ['Hutto','austin','A Hutto plumber advertised 24-hour help with leaks and water heaters.','The first screen offered a call or a scheduled consultation.','If a customer with an active leak schedules a consultation, how do you flag it for urgent attention?']],
+ dental:[
+ ['Murphy','dfw','A dental office offered a $90 limited emergency exam and X-rays.','The chat window offered help with emergencies and finding an appointment.','When a patient asks about the $90 exam in chat, how quickly can your team confirm a slot?'],
+ today>='2026-12-16' && today<='2026-12-27'?
+ ['Bedford','dfw','The ad offered a $150 new-patient visit.','The homepage showed a December 19–27 closure alongside a booking button.','How will you handle requests for the $150 offer while the office is closed?']:
+ ['DeSoto','dfw','A new-patient exam and X-rays were advertised at $89.','The homepage emphasized transparent pricing and showed Book and Call options.','What do callers want to know about the $89 package before choosing a time?'],
+ ['Cypress','houston','The ad offered same-day visits for patients in pain.','The homepage showed Book Online and a $500 orthodontic down payment.','Can a patient in pain go straight to urgent scheduling without going through orthodontic offers?']]
+};
+const data={"austin|dental": [194, 470], "austin|hvac": [35, 97], "austin|plumbing": [18, 72], "austin|roofing": [30, 135], "dfw|dental": [524, 1677], "dfw|hvac": [76, 274], "dfw|plumbing": [74, 386], "dfw|roofing": [86, 635], "houston|dental": [439, 1314], "houston|hvac": [53, 263], "houston|plumbing": [49, 403], "houston|roofing": [46, 344], "san_antonio|dental": [130, 401], "san_antonio|hvac": [27, 80], "san_antonio|plumbing": [20, 84], "san_antonio|roofing": [25, 117]},metro=el('metro'),trade=el('trade'),focus=el('focus'),draft=el('draft'),response=el('response'),initial=response.textContent;
+const cells=Array.from(document.querySelectorAll('.hg-c'));
+const title=k=>Array.from(trade.options).find(o=>o.value===k).text;
+const place=k=>Array.from(metro.options).find(o=>o.value===k).text;
+const fmt=n=>n.toLocaleString('en-US');
+function update(){
+ const t=trade.value,m=metro.value,[ads,checked]=data[m+'|'+t];
+ const f=focus.value.trim(),sector=title(t),city=place(m);
+ el('coverage').textContent=fmt(ads)+' advertisers in '+fmt(checked)+' websites checked · December 15 study';
+ const message='Hi Mohamed,\n\nCould you send up to three free '+sector+' briefs from '+city+'?'+(f?'\nMy area or specialty is '+f+'.':'')+'\nPlease include dated ad evidence, the mobile homepage observation and a question for each business.';
+ draft.value='To: mo@localadwatch.app\n'+message;
+ el('request').href='mailto:mo@localadwatch.app?subject='+encodeURIComponent(sector+' sample — '+city)+'&body='+encodeURIComponent(message);
+ draft.hidden=true;response.textContent=initial;
+ cells.forEach(a=>a.setAttribute('aria-current',String(a.dataset.trade===t && a.dataset.metro===m)));
+ const rank=Array.from(metro.options,o=>[place(o.value),data[o.value+'|'+t]]).sort((a,b)=>b[1][0]/b[1][1]-a[1][0]/a[1][1]);
+ el('comparison').textContent=city+' · '+sector+' — '+fmt(ads)+' of '+fmt(checked)+' checked ('+(100*ads/checked).toFixed(1)+'%). '+(rank[0][0]===city?'The largest sample by count was '+[...rank].sort((a,b)=>b[1][0]-a[1][0])[0][0]+' with '+Math.max(...rank.map(r=>r[1][0]))+' advertisers.':'Highest share in this industry was '+rank[0][0]+' at '+(100*rank[0][1][0]/rank[0][1][1]).toFixed(1)+'%.');
+}
+function choose(m,t){
+ if(metro.value!==m||trade.value!==t)focus.value='';
+ metro.value=m;trade.value=t;update();
+}
+let current;
+const slug=s=>s.toLowerCase().replaceAll(' ','-');
+function show(t,i,sync){
+ const [town,area,ad,mobile,q]=notes[t][i];
+ current={t,area,code:t+'-'+slug(town)};
+ el('industry').textContent=title(t)+' · Texas';
+ el('exTitle').textContent=town+', TX';el('exAd').textContent=ad;el('exHome').textContent=mobile;el('exAsk').textContent=q;
+ el('notice').textContent='';el('permalink').hidden=true;
+ document.querySelectorAll('[data-sector]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sector===t)));
+ const cities=document.querySelector('.cities');
+ if(cities.dataset.active!==t){
+  cities.replaceChildren();cities.dataset.active=t;
+  notes[t].forEach(([name],n)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(t,n,true);cities.append(b)});
  }
- const el=id=>document.getElementById(id),tabs=document.querySelector('.switches');
- examples.forEach(([town,ad,home,ask],i)=>{
-   const btn=document.createElement('button');
-   btn.textContent=town;btn.type='button';btn.setAttribute('aria-pressed',String(!i));tabs.append(btn);
-   btn.addEventListener('click',()=>{
-     for(const node of tabs.children)node.setAttribute('aria-pressed',String(node===btn));
-     el('exTitle').textContent=town+', TX';el('exIndex').textContent='0'+(i+1)+' / 03';
-     el('exAd').textContent=ad;el('exHome').textContent=home;el('exAsk').textContent=ask;
-   });
- });
- const data={"austin|dental": [194, 470], "austin|hvac": [35, 97], "austin|plumbing": [18, 72], "austin|roofing": [30, 135], "dfw|dental": [524, 1677], "dfw|hvac": [76, 274], "dfw|plumbing": [74, 386], "dfw|roofing": [86, 635], "houston|dental": [439, 1314], "houston|hvac": [53, 263], "houston|plumbing": [49, 403], "houston|roofing": [46, 344], "san_antonio|dental": [130, 401], "san_antonio|hvac": [27, 80], "san_antonio|plumbing": [20, 84], "san_antonio|roofing": [25, 117]},area=el('area'),metro=el('metro'),trade=el('trade'),request=el('request'),response=el('response'),draft=el('draft');
- const initial=response.textContent;
- document.addEventListener('click',event=>{
-   const cell=event.target.closest('a.hg-c');
-   if(!cell || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
-   if(metro.value!==cell.dataset.metro || trade.value!==cell.dataset.trade) el('focus').value='';
-   metro.value=cell.dataset.metro;
-   trade.value=cell.dataset.trade;
-   update();
- });
- function update(){
-   const entry=data[metro.value+'|'+trade.value],place=metro.selectedOptions[0].text,sector=trade.selectedOptions[0].text;
-   el('coverage').textContent=entry[0].toLocaleString('en-US')+' advertisers · '+entry[1].toLocaleString('en-US')+' checked · '+place+' / '+sector;
-   const focus=el('focus').value.trim();
-   draft.value="To: mo@localadwatch.app\nHi Mo, could you share up to three "+sector+" examples from "+place+"?"+(focus?"\nMy area or specialty is "+focus+".":"")+"\nPlease include the ad, mobile homepage and observation date.";
-   request.href="mailto:mo@localadwatch.app?subject="+encodeURIComponent(sector+" sample — "+place)+"&body="+encodeURIComponent(draft.value.split('\n').slice(1).join('\n'));
-   draft.hidden=true;response.textContent=initial;
- }
- area.addEventListener('input',update);area.addEventListener('change',update);area.addEventListener('submit',e=>{e.preventDefault();request.click()});update();
- el('copy').addEventListener('click',async()=>{
-   const message=draft.value;
-   try{await navigator.clipboard.writeText(message);if(message!==draft.value)return;response.textContent="Copied. Paste it into your email app to send."}
-   catch{draft.hidden=false;draft.select();response.textContent="Copy this request into your email app."}
- });
+ Array.from(cities.children).forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+ if(sync)choose(area,t);
+}
+document.querySelectorAll('[data-sector]').forEach(b=>b.onclick=()=>show(b.dataset.sector,0,true));
+el('like').onclick=()=>choose(current.area,current.t);
+el('print').onclick=()=>window.print();
+el('share').onclick=async()=>{
+ const url='https://localadwatch.app/?brief='+current.code+'#examples';
+ el('permalink').value=url;
+ try{await navigator.clipboard.writeText(url);el('notice').textContent='Public brief link copied.'}
+ catch{el('notice').textContent='Copy this public link.';el('permalink').hidden=false;el('permalink').select()}
+};
+cells.forEach(a=>a.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey)choose(a.dataset.metro,a.dataset.trade)});
+for(const mode of ['nums','shareMode'])el(mode).onclick=()=>{
+ el('grid').classList.toggle('shares',mode==='shareMode');
+ for(const id of ['nums','shareMode'])el(id).setAttribute('aria-pressed',String(mode===id));
+};
+for(const box of [metro,trade])box.onchange=()=>{focus.value='';update()};
+focus.oninput=update;
+el('area').onsubmit=e=>{e.preventDefault();el('request').click()};
+el('copy').onclick=async()=>{
+ const message=draft.value;
+ try{await navigator.clipboard.writeText(message);if(message===draft.value)response.textContent='Copied. Paste it into your email app to send.'}
+ catch{draft.hidden=false;draft.select();response.textContent='Copy this request into your email app.'}
+};
+const code=new URLSearchParams(location.search).get('brief');
+show('roofing',0,true);
+for(const [t,rows] of Object.entries(notes)){
+ const i=rows.findIndex(([town])=>t+'-'+slug(town)===code);
+ if(i>=0)show(t,i,true);
+ else if(t==='dental' && (code==='dental-bedford'||code==='dental-desoto')) show(t,0,true);
+}
 })();
-</script>
-
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><b data-count="6752">6,752</b><span>business websites in the December 15 sample</span></div>
-    <div class="stat"><b data-count="1826">1,826</b><span>ran Google ads in the 30 days through December 15</span></div>
-    <div class="stat"><b data-count="1077">1,077</b><span>sites where we did not detect call tracking</span></div>
-    <div class="stat"><b data-count="51">51</b><span>advertisers whose earliest returned ad was first shown in the last 30 days</span></div>
-  </div>
-</div>
-
-<section class="sec" id="data">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Inside the Texas sample</h2>
-      <p>Four metros and four trades. Each business is counted once by website. The ad window ends December 15, 2026.</p>
-    </div>
-    <div class="bento">
-      <div class="card c-map"><h3>Where they are</h3><p>Businesses with ads observed during the study window.</p><svg viewBox="-20 -10 560 511" class="map" role="img" aria-label="Texas map: advertisers per metro, Dallas-Fort Worth 760, Houston 587, Austin 277, San Antonio 202"><g class="dots"><circle cx="149.8" cy="0.0" r="2.1"/><circle cx="162.3" cy="0.0" r="2.1"/><circle cx="174.8" cy="0.0" r="2.1"/><circle cx="187.3" cy="0.0" r="2.1"/><circle cx="199.8" cy="0.0" r="2.1"/><circle cx="212.3" cy="0.0" r="2.1"/><circle cx="224.8" cy="0.0" r="2.1"/><circle cx="237.3" cy="0.0" r="2.1"/><circle cx="249.7" cy="0.0" r="2.1"/><circle cx="262.2" cy="0.0" r="2.1"/><circle cx="149.8" cy="12.5" r="2.1"/><circle cx="162.3" cy="12.5" r="2.1"/><circle cx="174.8" cy="12.5" r="2.1"/><circle cx="187.3" cy="12.5" r="2.1"/><circle cx="199.8" cy="12.5" r="2.1"/><circle cx="212.3" cy="12.5" r="2.1"/><circle cx="224.8" cy="12.5" r="2.1"/><circle cx="237.3" cy="12.5" r="2.1"/><circle cx="249.7" cy="12.5" r="2.1"/><circle cx="262.2" cy="12.5" r="2.1"/><circle cx="149.8" cy="25.0" r="2.1"/><circle cx="162.3" cy="25.0" r="2.1"/><circle cx="174.8" cy="25.0" r="2.1"/><circle cx="187.3" cy="25.0" r="2.1"/><circle cx="199.8" cy="25.0" r="2.1"/><circle cx="212.3" cy="25.0" r="2.1"/><circle cx="224.8" cy="25.0" r="2.1"/><circle cx="237.3" cy="25.0" r="2.1"/><circle cx="249.7" cy="25.0" r="2.1"/><circle cx="262.2" cy="25.0" r="2.1"/><circle cx="149.8" cy="37.5" r="2.1"/><circle cx="162.3" cy="37.5" r="2.1"/><circle cx="174.8" cy="37.5" r="2.1"/><circle cx="187.3" cy="37.5" r="2.1"/><circle cx="199.8" cy="37.5" r="2.1"/><circle cx="212.3" cy="37.5" r="2.1"/><circle cx="224.8" cy="37.5" r="2.1"/><circle cx="237.3" cy="37.5" r="2.1"/><circle cx="249.7" cy="37.5" r="2.1"/><circle cx="262.2" cy="37.5" r="2.1"/><circle cx="149.8" cy="49.9" r="2.1"/><circle cx="162.3" cy="49.9" r="2.1"/><circle cx="174.8" cy="49.9" r="2.1"/><circle cx="187.3" cy="49.9" r="2.1"/><circle cx="199.8" cy="49.9" r="2.1"/><circle cx="212.3" cy="49.9" r="2.1"/><circle cx="224.8" cy="49.9" r="2.1"/><circle cx="237.3" cy="49.9" r="2.1"/><circle cx="249.7" cy="49.9" r="2.1"/><circle cx="262.2" cy="49.9" r="2.1"/><circle cx="149.8" cy="62.4" r="2.1"/><circle cx="162.3" cy="62.4" r="2.1"/><circle cx="174.8" cy="62.4" r="2.1"/><circle cx="187.3" cy="62.4" r="2.1"/><circle cx="199.8" cy="62.4" r="2.1"/><circle cx="212.3" cy="62.4" r="2.1"/><circle cx="224.8" cy="62.4" r="2.1"/><circle cx="237.3" cy="62.4" r="2.1"/><circle cx="249.7" cy="62.4" r="2.1"/><circle cx="262.2" cy="62.4" r="2.1"/><circle cx="149.8" cy="74.9" r="2.1"/><circle cx="162.3" cy="74.9" r="2.1"/><circle cx="174.8" cy="74.9" r="2.1"/><circle cx="187.3" cy="74.9" r="2.1"/><circle cx="199.8" cy="74.9" r="2.1"/><circle cx="212.3" cy="74.9" r="2.1"/><circle cx="224.8" cy="74.9" r="2.1"/><circle cx="237.3" cy="74.9" r="2.1"/><circle cx="249.7" cy="74.9" r="2.1"/><circle cx="262.2" cy="74.9" r="2.1"/><circle cx="149.8" cy="87.4" r="2.1"/><circle cx="162.3" cy="87.4" r="2.1"/><circle cx="174.8" cy="87.4" r="2.1"/><circle cx="187.3" cy="87.4" r="2.1"/><circle cx="199.8" cy="87.4" r="2.1"/><circle cx="212.3" cy="87.4" r="2.1"/><circle cx="224.8" cy="87.4" r="2.1"/><circle cx="237.3" cy="87.4" r="2.1"/><circle cx="249.7" cy="87.4" r="2.1"/><circle cx="262.2" cy="87.4" r="2.1"/><circle cx="149.8" cy="99.9" r="2.1"/><circle cx="162.3" cy="99.9" r="2.1"/><circle cx="174.8" cy="99.9" r="2.1"/><circle cx="187.3" cy="99.9" r="2.1"/><circle cx="199.8" cy="99.9" r="2.1"/><circle cx="212.3" cy="99.9" r="2.1"/><circle cx="224.8" cy="99.9" r="2.1"/><circle cx="237.3" cy="99.9" r="2.1"/><circle cx="249.7" cy="99.9" r="2.1"/><circle cx="262.2" cy="99.9" r="2.1"/><circle cx="274.7" cy="99.9" r="2.1"/><circle cx="287.2" cy="99.9" r="2.1"/><circle cx="149.8" cy="112.4" r="2.1"/><circle cx="162.3" cy="112.4" r="2.1"/><circle cx="174.8" cy="112.4" r="2.1"/><circle cx="187.3" cy="112.4" r="2.1"/><circle cx="199.8" cy="112.4" r="2.1"/><circle cx="212.3" cy="112.4" r="2.1"/><circle cx="224.8" cy="112.4" r="2.1"/><circle cx="237.3" cy="112.4" r="2.1"/><circle cx="249.7" cy="112.4" r="2.1"/><circle cx="262.2" cy="112.4" r="2.1"/><circle cx="274.7" cy="112.4" r="2.1"/><circle cx="287.2" cy="112.4" r="2.1"/><circle cx="299.7" cy="112.4" r="2.1"/><circle cx="312.2" cy="112.4" r="2.1"/><circle cx="324.7" cy="112.4" r="2.1"/><circle cx="149.8" cy="124.9" r="2.1"/><circle cx="162.3" cy="124.9" r="2.1"/><circle cx="174.8" cy="124.9" r="2.1"/><circle cx="187.3" cy="124.9" r="2.1"/><circle cx="199.8" cy="124.9" r="2.1"/><circle cx="212.3" cy="124.9" r="2.1"/><circle cx="224.8" cy="124.9" r="2.1"/><circle cx="237.3" cy="124.9" r="2.1"/><circle cx="249.7" cy="124.9" r="2.1"/><circle cx="262.2" cy="124.9" r="2.1"/><circle cx="274.7" cy="124.9" r="2.1"/><circle cx="287.2" cy="124.9" r="2.1"/><circle cx="299.7" cy="124.9" r="2.1"/><circle cx="312.2" cy="124.9" r="2.1"/><circle cx="324.7" cy="124.9" r="2.1"/><circle cx="337.1" cy="124.9" r="2.1"/><circle cx="349.6" cy="124.9" r="2.1"/><circle cx="362.1" cy="124.9" r="2.1"/><circle cx="387.1" cy="124.9" r="2.1"/><circle cx="399.6" cy="124.9" r="2.1"/><circle cx="424.6" cy="124.9" r="2.1"/><circle cx="437.0" cy="124.9" r="2.1"/><circle cx="449.5" cy="124.9" r="2.1"/><circle cx="462.0" cy="124.9" r="2.1"/><circle cx="149.8" cy="137.4" r="2.1"/><circle cx="162.3" cy="137.4" r="2.1"/><circle cx="174.8" cy="137.4" r="2.1"/><circle cx="187.3" cy="137.4" r="2.1"/><circle cx="199.8" cy="137.4" r="2.1"/><circle cx="212.3" cy="137.4" r="2.1"/><circle cx="224.8" cy="137.4" r="2.1"/><circle cx="237.3" cy="137.4" r="2.1"/><circle cx="249.7" cy="137.4" r="2.1"/><circle cx="262.2" cy="137.4" r="2.1"/><circle cx="274.7" cy="137.4" r="2.1"/><circle cx="287.2" cy="137.4" r="2.1"/><circle cx="299.7" cy="137.4" r="2.1"/><circle cx="312.2" cy="137.4" r="2.1"/><circle cx="324.7" cy="137.4" r="2.1"/><circle cx="337.1" cy="137.4" r="2.1"/><circle cx="349.6" cy="137.4" r="2.1"/><circle cx="362.1" cy="137.4" r="2.1"/><circle cx="374.6" cy="137.4" r="2.1"/><circle cx="387.1" cy="137.4" r="2.1"/><circle cx="399.6" cy="137.4" r="2.1"/><circle cx="412.1" cy="137.4" r="2.1"/><circle cx="424.6" cy="137.4" r="2.1"/><circle cx="437.0" cy="137.4" r="2.1"/><circle cx="449.5" cy="137.4" r="2.1"/><circle cx="462.0" cy="137.4" r="2.1"/><circle cx="474.5" cy="137.4" r="2.1"/><circle cx="487.0" cy="137.4" r="2.1"/><circle cx="499.5" cy="137.4" r="2.1"/><circle cx="149.8" cy="149.8" r="2.1"/><circle cx="162.3" cy="149.8" r="2.1"/><circle cx="174.8" cy="149.8" r="2.1"/><circle cx="187.3" cy="149.8" r="2.1"/><circle cx="199.8" cy="149.8" r="2.1"/><circle cx="212.3" cy="149.8" r="2.1"/><circle cx="224.8" cy="149.8" r="2.1"/><circle cx="237.3" cy="149.8" r="2.1"/><circle cx="249.7" cy="149.8" r="2.1"/><circle cx="262.2" cy="149.8" r="2.1"/><circle cx="274.7" cy="149.8" r="2.1"/><circle cx="287.2" cy="149.8" r="2.1"/><circle cx="299.7" cy="149.8" r="2.1"/><circle cx="312.2" cy="149.8" r="2.1"/><circle cx="324.7" cy="149.8" r="2.1"/><circle cx="337.1" cy="149.8" r="2.1"/><circle cx="349.6" cy="149.8" r="2.1"/><circle cx="362.1" cy="149.8" r="2.1"/><circle cx="374.6" cy="149.8" r="2.1"/><circle cx="387.1" cy="149.8" r="2.1"/><circle cx="399.6" cy="149.8" r="2.1"/><circle cx="412.1" cy="149.8" r="2.1"/><circle cx="424.6" cy="149.8" r="2.1"/><circle cx="437.0" cy="149.8" r="2.1"/><circle cx="449.5" cy="149.8" r="2.1"/><circle cx="462.0" cy="149.8" r="2.1"/><circle cx="474.5" cy="149.8" r="2.1"/><circle cx="487.0" cy="149.8" r="2.1"/><circle cx="499.5" cy="149.8" r="2.1"/><circle cx="149.8" cy="162.3" r="2.1"/><circle cx="162.3" cy="162.3" r="2.1"/><circle cx="174.8" cy="162.3" r="2.1"/><circle cx="187.3" cy="162.3" r="2.1"/><circle cx="199.8" cy="162.3" r="2.1"/><circle cx="212.3" cy="162.3" r="2.1"/><circle cx="224.8" cy="162.3" r="2.1"/><circle cx="237.3" cy="162.3" r="2.1"/><circle cx="249.7" cy="162.3" r="2.1"/><circle cx="262.2" cy="162.3" r="2.1"/><circle cx="274.7" cy="162.3" r="2.1"/><circle cx="287.2" cy="162.3" r="2.1"/><circle cx="299.7" cy="162.3" r="2.1"/><circle cx="312.2" cy="162.3" r="2.1"/><circle cx="324.7" cy="162.3" r="2.1"/><circle cx="337.1" cy="162.3" r="2.1"/><circle cx="349.6" cy="162.3" r="2.1"/><circle cx="362.1" cy="162.3" r="2.1"/><circle cx="374.6" cy="162.3" r="2.1"/><circle cx="387.1" cy="162.3" r="2.1"/><circle cx="399.6" cy="162.3" r="2.1"/><circle cx="412.1" cy="162.3" r="2.1"/><circle cx="424.6" cy="162.3" r="2.1"/><circle cx="437.0" cy="162.3" r="2.1"/><circle cx="449.5" cy="162.3" r="2.1"/><circle cx="462.0" cy="162.3" r="2.1"/><circle cx="474.5" cy="162.3" r="2.1"/><circle cx="487.0" cy="162.3" r="2.1"/><circle cx="499.5" cy="162.3" r="2.1"/><circle cx="149.8" cy="174.8" r="2.1"/><circle cx="162.3" cy="174.8" r="2.1"/><circle cx="174.8" cy="174.8" r="2.1"/><circle cx="187.3" cy="174.8" r="2.1"/><circle cx="199.8" cy="174.8" r="2.1"/><circle cx="212.3" cy="174.8" r="2.1"/><circle cx="224.8" cy="174.8" r="2.1"/><circle cx="237.3" cy="174.8" r="2.1"/><circle cx="249.7" cy="174.8" r="2.1"/><circle cx="262.2" cy="174.8" r="2.1"/><circle cx="274.7" cy="174.8" r="2.1"/><circle cx="287.2" cy="174.8" r="2.1"/><circle cx="299.7" cy="174.8" r="2.1"/><circle cx="312.2" cy="174.8" r="2.1"/><circle cx="324.7" cy="174.8" r="2.1"/><circle cx="337.1" cy="174.8" r="2.1"/><circle cx="349.6" cy="174.8" r="2.1"/><circle cx="362.1" cy="174.8" r="2.1"/><circle cx="374.6" cy="174.8" r="2.1"/><circle cx="387.1" cy="174.8" r="2.1"/><circle cx="399.6" cy="174.8" r="2.1"/><circle cx="412.1" cy="174.8" r="2.1"/><circle cx="424.6" cy="174.8" r="2.1"/><circle cx="437.0" cy="174.8" r="2.1"/><circle cx="449.5" cy="174.8" r="2.1"/><circle cx="462.0" cy="174.8" r="2.1"/><circle cx="474.5" cy="174.8" r="2.1"/><circle cx="487.0" cy="174.8" r="2.1"/><circle cx="499.5" cy="174.8" r="2.1"/><circle cx="149.8" cy="187.3" r="2.1"/><circle cx="162.3" cy="187.3" r="2.1"/><circle cx="174.8" cy="187.3" r="2.1"/><circle cx="187.3" cy="187.3" r="2.1"/><circle cx="199.8" cy="187.3" r="2.1"/><circle cx="212.3" cy="187.3" r="2.1"/><circle cx="224.8" cy="187.3" r="2.1"/><circle cx="237.3" cy="187.3" r="2.1"/><circle cx="249.7" cy="187.3" r="2.1"/><circle cx="262.2" cy="187.3" r="2.1"/><circle cx="274.7" cy="187.3" r="2.1"/><circle cx="287.2" cy="187.3" r="2.1"/><circle cx="299.7" cy="187.3" r="2.1"/><circle cx="312.2" cy="187.3" r="2.1"/><circle cx="324.7" cy="187.3" r="2.1"/><circle cx="337.1" cy="187.3" r="2.1"/><circle cx="349.6" cy="187.3" r="2.1"/><circle cx="362.1" cy="187.3" r="2.1"/><circle cx="374.6" cy="187.3" r="2.1"/><circle cx="387.1" cy="187.3" r="2.1"/><circle cx="399.6" cy="187.3" r="2.1"/><circle cx="412.1" cy="187.3" r="2.1"/><circle cx="424.6" cy="187.3" r="2.1"/><circle cx="437.0" cy="187.3" r="2.1"/><circle cx="449.5" cy="187.3" r="2.1"/><circle cx="462.0" cy="187.3" r="2.1"/><circle cx="474.5" cy="187.3" r="2.1"/><circle cx="487.0" cy="187.3" r="2.1"/><circle cx="499.5" cy="187.3" r="2.1"/><circle cx="149.8" cy="199.8" r="2.1"/><circle cx="162.3" cy="199.8" r="2.1"/><circle cx="174.8" cy="199.8" r="2.1"/><circle cx="187.3" cy="199.8" r="2.1"/><circle cx="199.8" cy="199.8" r="2.1"/><circle cx="212.3" cy="199.8" r="2.1"/><circle cx="224.8" cy="199.8" r="2.1"/><circle cx="237.3" cy="199.8" r="2.1"/><circle cx="249.7" cy="199.8" r="2.1"/><circle cx="262.2" cy="199.8" r="2.1"/><circle cx="274.7" cy="199.8" r="2.1"/><circle cx="287.2" cy="199.8" r="2.1"/><circle cx="299.7" cy="199.8" r="2.1"/><circle cx="312.2" cy="199.8" r="2.1"/><circle cx="324.7" cy="199.8" r="2.1"/><circle cx="337.1" cy="199.8" r="2.1"/><circle cx="349.6" cy="199.8" r="2.1"/><circle cx="362.1" cy="199.8" r="2.1"/><circle cx="374.6" cy="199.8" r="2.1"/><circle cx="387.1" cy="199.8" r="2.1"/><circle cx="399.6" cy="199.8" r="2.1"/><circle cx="412.1" cy="199.8" r="2.1"/><circle cx="424.6" cy="199.8" r="2.1"/><circle cx="437.0" cy="199.8" r="2.1"/><circle cx="449.5" cy="199.8" r="2.1"/><circle cx="462.0" cy="199.8" r="2.1"/><circle cx="474.5" cy="199.8" r="2.1"/><circle cx="487.0" cy="199.8" r="2.1"/><circle cx="499.5" cy="199.8" r="2.1"/><circle cx="12.5" cy="212.3" r="2.1"/><circle cx="25.0" cy="212.3" r="2.1"/><circle cx="37.5" cy="212.3" r="2.1"/><circle cx="49.9" cy="212.3" r="2.1"/><circle cx="62.4" cy="212.3" r="2.1"/><circle cx="74.9" cy="212.3" r="2.1"/><circle cx="87.4" cy="212.3" r="2.1"/><circle cx="99.9" cy="212.3" r="2.1"/><circle cx="112.4" cy="212.3" r="2.1"/><circle cx="124.9" cy="212.3" r="2.1"/><circle cx="137.4" cy="212.3" r="2.1"/><circle cx="149.8" cy="212.3" r="2.1"/><circle cx="162.3" cy="212.3" r="2.1"/><circle cx="174.8" cy="212.3" r="2.1"/><circle cx="187.3" cy="212.3" r="2.1"/><circle cx="199.8" cy="212.3" r="2.1"/><circle cx="212.3" cy="212.3" r="2.1"/><circle cx="224.8" cy="212.3" r="2.1"/><circle cx="237.3" cy="212.3" r="2.1"/><circle cx="249.7" cy="212.3" r="2.1"/><circle cx="262.2" cy="212.3" r="2.1"/><circle cx="274.7" cy="212.3" r="2.1"/><circle cx="287.2" cy="212.3" r="2.1"/><circle cx="299.7" cy="212.3" r="2.1"/><circle cx="312.2" cy="212.3" r="2.1"/><circle cx="324.7" cy="212.3" r="2.1"/><circle cx="337.1" cy="212.3" r="2.1"/><circle cx="349.6" cy="212.3" r="2.1"/><circle cx="362.1" cy="212.3" r="2.1"/><circle cx="374.6" cy="212.3" r="2.1"/><circle cx="387.1" cy="212.3" r="2.1"/><circle cx="399.6" cy="212.3" r="2.1"/><circle cx="412.1" cy="212.3" r="2.1"/><circle cx="424.6" cy="212.3" r="2.1"/><circle cx="437.0" cy="212.3" r="2.1"/><circle cx="449.5" cy="212.3" r="2.1"/><circle cx="462.0" cy="212.3" r="2.1"/><circle cx="474.5" cy="212.3" r="2.1"/><circle cx="487.0" cy="212.3" r="2.1"/><circle cx="499.5" cy="212.3" r="2.1"/><circle cx="25.0" cy="224.8" r="2.1"/><circle cx="37.5" cy="224.8" r="2.1"/><circle cx="49.9" cy="224.8" r="2.1"/><circle cx="62.4" cy="224.8" r="2.1"/><circle cx="74.9" cy="224.8" r="2.1"/><circle cx="87.4" cy="224.8" r="2.1"/><circle cx="99.9" cy="224.8" r="2.1"/><circle cx="112.4" cy="224.8" r="2.1"/><circle cx="124.9" cy="224.8" r="2.1"/><circle cx="137.4" cy="224.8" r="2.1"/><circle cx="149.8" cy="224.8" r="2.1"/><circle cx="162.3" cy="224.8" r="2.1"/><circle cx="174.8" cy="224.8" r="2.1"/><circle cx="187.3" cy="224.8" r="2.1"/><circle cx="199.8" cy="224.8" r="2.1"/><circle cx="212.3" cy="224.8" r="2.1"/><circle cx="224.8" cy="224.8" r="2.1"/><circle cx="237.3" cy="224.8" r="2.1"/><circle cx="249.7" cy="224.8" r="2.1"/><circle cx="262.2" cy="224.8" r="2.1"/><circle cx="274.7" cy="224.8" r="2.1"/><circle cx="287.2" cy="224.8" r="2.1"/><circle cx="299.7" cy="224.8" r="2.1"/><circle cx="312.2" cy="224.8" r="2.1"/><circle cx="324.7" cy="224.8" r="2.1"/><circle cx="337.1" cy="224.8" r="2.1"/><circle cx="349.6" cy="224.8" r="2.1"/><circle cx="362.1" cy="224.8" r="2.1"/><circle cx="374.6" cy="224.8" r="2.1"/><circle cx="387.1" cy="224.8" r="2.1"/><circle cx="399.6" cy="224.8" r="2.1"/><circle cx="412.1" cy="224.8" r="2.1"/><circle cx="424.6" cy="224.8" r="2.1"/><circle cx="437.0" cy="224.8" r="2.1"/><circle cx="449.5" cy="224.8" r="2.1"/><circle cx="462.0" cy="224.8" r="2.1"/><circle cx="474.5" cy="224.8" r="2.1"/><circle cx="487.0" cy="224.8" r="2.1"/><circle cx="499.5" cy="224.8" r="2.1"/><circle cx="37.5" cy="237.3" r="2.1"/><circle cx="49.9" cy="237.3" r="2.1"/><circle cx="62.4" cy="237.3" r="2.1"/><circle cx="74.9" cy="237.3" r="2.1"/><circle cx="87.4" cy="237.3" r="2.1"/><circle cx="99.9" cy="237.3" r="2.1"/><circle cx="112.4" cy="237.3" r="2.1"/><circle cx="124.9" cy="237.3" r="2.1"/><circle cx="137.4" cy="237.3" r="2.1"/><circle cx="149.8" cy="237.3" r="2.1"/><circle cx="162.3" cy="237.3" r="2.1"/><circle cx="174.8" cy="237.3" r="2.1"/><circle cx="187.3" cy="237.3" r="2.1"/><circle cx="199.8" cy="237.3" r="2.1"/><circle cx="212.3" cy="237.3" r="2.1"/><circle cx="224.8" cy="237.3" r="2.1"/><circle cx="237.3" cy="237.3" r="2.1"/><circle cx="249.7" cy="237.3" r="2.1"/><circle cx="262.2" cy="237.3" r="2.1"/><circle cx="274.7" cy="237.3" r="2.1"/><circle cx="287.2" cy="237.3" r="2.1"/><circle cx="299.7" cy="237.3" r="2.1"/><circle cx="312.2" cy="237.3" r="2.1"/><circle cx="324.7" cy="237.3" r="2.1"/><circle cx="337.1" cy="237.3" r="2.1"/><circle cx="349.6" cy="237.3" r="2.1"/><circle cx="362.1" cy="237.3" r="2.1"/><circle cx="374.6" cy="237.3" r="2.1"/><circle cx="387.1" cy="237.3" r="2.1"/><circle cx="399.6" cy="237.3" r="2.1"/><circle cx="412.1" cy="237.3" r="2.1"/><circle cx="424.6" cy="237.3" r="2.1"/><circle cx="437.0" cy="237.3" r="2.1"/><circle cx="449.5" cy="237.3" r="2.1"/><circle cx="462.0" cy="237.3" r="2.1"/><circle cx="474.5" cy="237.3" r="2.1"/><circle cx="487.0" cy="237.3" r="2.1"/><circle cx="499.5" cy="237.3" r="2.1"/><circle cx="512.0" cy="237.3" r="2.1"/><circle cx="49.9" cy="249.7" r="2.1"/><circle cx="62.4" cy="249.7" r="2.1"/><circle cx="74.9" cy="249.7" r="2.1"/><circle cx="87.4" cy="249.7" r="2.1"/><circle cx="99.9" cy="249.7" r="2.1"/><circle cx="112.4" cy="249.7" r="2.1"/><circle cx="124.9" cy="249.7" r="2.1"/><circle cx="137.4" cy="249.7" r="2.1"/><circle cx="149.8" cy="249.7" r="2.1"/><circle cx="162.3" cy="249.7" r="2.1"/><circle cx="174.8" cy="249.7" r="2.1"/><circle cx="187.3" cy="249.7" r="2.1"/><circle cx="199.8" cy="249.7" r="2.1"/><circle cx="212.3" cy="249.7" r="2.1"/><circle cx="224.8" cy="249.7" r="2.1"/><circle cx="237.3" cy="249.7" r="2.1"/><circle cx="249.7" cy="249.7" r="2.1"/><circle cx="262.2" cy="249.7" r="2.1"/><circle cx="274.7" cy="249.7" r="2.1"/><circle cx="287.2" cy="249.7" r="2.1"/><circle cx="299.7" cy="249.7" r="2.1"/><circle cx="312.2" cy="249.7" r="2.1"/><circle cx="324.7" cy="249.7" r="2.1"/><circle cx="337.1" cy="249.7" r="2.1"/><circle cx="349.6" cy="249.7" r="2.1"/><circle cx="362.1" cy="249.7" r="2.1"/><circle cx="374.6" cy="249.7" r="2.1"/><circle cx="387.1" cy="249.7" r="2.1"/><circle cx="399.6" cy="249.7" r="2.1"/><circle cx="412.1" cy="249.7" r="2.1"/><circle cx="424.6" cy="249.7" r="2.1"/><circle cx="437.0" cy="249.7" r="2.1"/><circle cx="449.5" cy="249.7" r="2.1"/><circle cx="462.0" cy="249.7" r="2.1"/><circle cx="474.5" cy="249.7" r="2.1"/><circle cx="487.0" cy="249.7" r="2.1"/><circle cx="499.5" cy="249.7" r="2.1"/><circle cx="512.0" cy="249.7" r="2.1"/><circle cx="62.4" cy="262.2" r="2.1"/><circle cx="74.9" cy="262.2" r="2.1"/><circle cx="87.4" cy="262.2" r="2.1"/><circle cx="99.9" cy="262.2" r="2.1"/><circle cx="112.4" cy="262.2" r="2.1"/><circle cx="124.9" cy="262.2" r="2.1"/><circle cx="137.4" cy="262.2" r="2.1"/><circle cx="149.8" cy="262.2" r="2.1"/><circle cx="162.3" cy="262.2" r="2.1"/><circle cx="174.8" cy="262.2" r="2.1"/><circle cx="187.3" cy="262.2" r="2.1"/><circle cx="199.8" cy="262.2" r="2.1"/><circle cx="212.3" cy="262.2" r="2.1"/><circle cx="224.8" cy="262.2" r="2.1"/><circle cx="237.3" cy="262.2" r="2.1"/><circle cx="249.7" cy="262.2" r="2.1"/><circle cx="262.2" cy="262.2" r="2.1"/><circle cx="274.7" cy="262.2" r="2.1"/><circle cx="287.2" cy="262.2" r="2.1"/><circle cx="299.7" cy="262.2" r="2.1"/><circle cx="312.2" cy="262.2" r="2.1"/><circle cx="324.7" cy="262.2" r="2.1"/><circle cx="337.1" cy="262.2" r="2.1"/><circle cx="349.6" cy="262.2" r="2.1"/><circle cx="362.1" cy="262.2" r="2.1"/><circle cx="374.6" cy="262.2" r="2.1"/><circle cx="387.1" cy="262.2" r="2.1"/><circle cx="399.6" cy="262.2" r="2.1"/><circle cx="412.1" cy="262.2" r="2.1"/><circle cx="424.6" cy="262.2" r="2.1"/><circle cx="437.0" cy="262.2" r="2.1"/><circle cx="449.5" cy="262.2" r="2.1"/><circle cx="462.0" cy="262.2" r="2.1"/><circle cx="474.5" cy="262.2" r="2.1"/><circle cx="487.0" cy="262.2" r="2.1"/><circle cx="499.5" cy="262.2" r="2.1"/><circle cx="512.0" cy="262.2" r="2.1"/><circle cx="74.9" cy="274.7" r="2.1"/><circle cx="87.4" cy="274.7" r="2.1"/><circle cx="99.9" cy="274.7" r="2.1"/><circle cx="112.4" cy="274.7" r="2.1"/><circle cx="124.9" cy="274.7" r="2.1"/><circle cx="137.4" cy="274.7" r="2.1"/><circle cx="149.8" cy="274.7" r="2.1"/><circle cx="162.3" cy="274.7" r="2.1"/><circle cx="174.8" cy="274.7" r="2.1"/><circle cx="187.3" cy="274.7" r="2.1"/><circle cx="199.8" cy="274.7" r="2.1"/><circle cx="212.3" cy="274.7" r="2.1"/><circle cx="224.8" cy="274.7" r="2.1"/><circle cx="237.3" cy="274.7" r="2.1"/><circle cx="249.7" cy="274.7" r="2.1"/><circle cx="262.2" cy="274.7" r="2.1"/><circle cx="274.7" cy="274.7" r="2.1"/><circle cx="287.2" cy="274.7" r="2.1"/><circle cx="299.7" cy="274.7" r="2.1"/><circle cx="312.2" cy="274.7" r="2.1"/><circle cx="324.7" cy="274.7" r="2.1"/><circle cx="337.1" cy="274.7" r="2.1"/><circle cx="349.6" cy="274.7" r="2.1"/><circle cx="362.1" cy="274.7" r="2.1"/><circle cx="374.6" cy="274.7" r="2.1"/><circle cx="387.1" cy="274.7" r="2.1"/><circle cx="399.6" cy="274.7" r="2.1"/><circle cx="412.1" cy="274.7" r="2.1"/><circle cx="424.6" cy="274.7" r="2.1"/><circle cx="437.0" cy="274.7" r="2.1"/><circle cx="449.5" cy="274.7" r="2.1"/><circle cx="462.0" cy="274.7" r="2.1"/><circle cx="474.5" cy="274.7" r="2.1"/><circle cx="487.0" cy="274.7" r="2.1"/><circle cx="499.5" cy="274.7" r="2.1"/><circle cx="512.0" cy="274.7" r="2.1"/><circle cx="74.9" cy="287.2" r="2.1"/><circle cx="87.4" cy="287.2" r="2.1"/><circle cx="99.9" cy="287.2" r="2.1"/><circle cx="112.4" cy="287.2" r="2.1"/><circle cx="124.9" cy="287.2" r="2.1"/><circle cx="137.4" cy="287.2" r="2.1"/><circle cx="149.8" cy="287.2" r="2.1"/><circle cx="162.3" cy="287.2" r="2.1"/><circle cx="174.8" cy="287.2" r="2.1"/><circle cx="187.3" cy="287.2" r="2.1"/><circle cx="199.8" cy="287.2" r="2.1"/><circle cx="212.3" cy="287.2" r="2.1"/><circle cx="224.8" cy="287.2" r="2.1"/><circle cx="237.3" cy="287.2" r="2.1"/><circle cx="249.7" cy="287.2" r="2.1"/><circle cx="262.2" cy="287.2" r="2.1"/><circle cx="274.7" cy="287.2" r="2.1"/><circle cx="287.2" cy="287.2" r="2.1"/><circle cx="299.7" cy="287.2" r="2.1"/><circle cx="312.2" cy="287.2" r="2.1"/><circle cx="324.7" cy="287.2" r="2.1"/><circle cx="337.1" cy="287.2" r="2.1"/><circle cx="349.6" cy="287.2" r="2.1"/><circle cx="362.1" cy="287.2" r="2.1"/><circle cx="374.6" cy="287.2" r="2.1"/><circle cx="387.1" cy="287.2" r="2.1"/><circle cx="399.6" cy="287.2" r="2.1"/><circle cx="412.1" cy="287.2" r="2.1"/><circle cx="424.6" cy="287.2" r="2.1"/><circle cx="437.0" cy="287.2" r="2.1"/><circle cx="449.5" cy="287.2" r="2.1"/><circle cx="462.0" cy="287.2" r="2.1"/><circle cx="474.5" cy="287.2" r="2.1"/><circle cx="487.0" cy="287.2" r="2.1"/><circle cx="499.5" cy="287.2" r="2.1"/><circle cx="87.4" cy="299.7" r="2.1"/><circle cx="99.9" cy="299.7" r="2.1"/><circle cx="112.4" cy="299.7" r="2.1"/><circle cx="124.9" cy="299.7" r="2.1"/><circle cx="137.4" cy="299.7" r="2.1"/><circle cx="149.8" cy="299.7" r="2.1"/><circle cx="162.3" cy="299.7" r="2.1"/><circle cx="174.8" cy="299.7" r="2.1"/><circle cx="187.3" cy="299.7" r="2.1"/><circle cx="199.8" cy="299.7" r="2.1"/><circle cx="212.3" cy="299.7" r="2.1"/><circle cx="224.8" cy="299.7" r="2.1"/><circle cx="237.3" cy="299.7" r="2.1"/><circle cx="249.7" cy="299.7" r="2.1"/><circle cx="262.2" cy="299.7" r="2.1"/><circle cx="274.7" cy="299.7" r="2.1"/><circle cx="287.2" cy="299.7" r="2.1"/><circle cx="299.7" cy="299.7" r="2.1"/><circle cx="312.2" cy="299.7" r="2.1"/><circle cx="324.7" cy="299.7" r="2.1"/><circle cx="337.1" cy="299.7" r="2.1"/><circle cx="349.6" cy="299.7" r="2.1"/><circle cx="362.1" cy="299.7" r="2.1"/><circle cx="374.6" cy="299.7" r="2.1"/><circle cx="387.1" cy="299.7" r="2.1"/><circle cx="399.6" cy="299.7" r="2.1"/><circle cx="412.1" cy="299.7" r="2.1"/><circle cx="424.6" cy="299.7" r="2.1"/><circle cx="437.0" cy="299.7" r="2.1"/><circle cx="449.5" cy="299.7" r="2.1"/><circle cx="462.0" cy="299.7" r="2.1"/><circle cx="474.5" cy="299.7" r="2.1"/><circle cx="487.0" cy="299.7" r="2.1"/><circle cx="499.5" cy="299.7" r="2.1"/><circle cx="87.4" cy="312.2" r="2.1"/><circle cx="99.9" cy="312.2" r="2.1"/><circle cx="112.4" cy="312.2" r="2.1"/><circle cx="124.9" cy="312.2" r="2.1"/><circle cx="137.4" cy="312.2" r="2.1"/><circle cx="149.8" cy="312.2" r="2.1"/><circle cx="162.3" cy="312.2" r="2.1"/><circle cx="212.3" cy="312.2" r="2.1"/><circle cx="224.8" cy="312.2" r="2.1"/><circle cx="237.3" cy="312.2" r="2.1"/><circle cx="249.7" cy="312.2" r="2.1"/><circle cx="262.2" cy="312.2" r="2.1"/><circle cx="274.7" cy="312.2" r="2.1"/><circle cx="287.2" cy="312.2" r="2.1"/><circle cx="299.7" cy="312.2" r="2.1"/><circle cx="312.2" cy="312.2" r="2.1"/><circle cx="324.7" cy="312.2" r="2.1"/><circle cx="337.1" cy="312.2" r="2.1"/><circle cx="349.6" cy="312.2" r="2.1"/><circle cx="362.1" cy="312.2" r="2.1"/><circle cx="374.6" cy="312.2" r="2.1"/><circle cx="387.1" cy="312.2" r="2.1"/><circle cx="399.6" cy="312.2" r="2.1"/><circle cx="412.1" cy="312.2" r="2.1"/><circle cx="424.6" cy="312.2" r="2.1"/><circle cx="437.0" cy="312.2" r="2.1"/><circle cx="449.5" cy="312.2" r="2.1"/><circle cx="462.0" cy="312.2" r="2.1"/><circle cx="474.5" cy="312.2" r="2.1"/><circle cx="487.0" cy="312.2" r="2.1"/><circle cx="499.5" cy="312.2" r="2.1"/><circle cx="99.9" cy="324.7" r="2.1"/><circle cx="112.4" cy="324.7" r="2.1"/><circle cx="124.9" cy="324.7" r="2.1"/><circle cx="137.4" cy="324.7" r="2.1"/><circle cx="149.8" cy="324.7" r="2.1"/><circle cx="224.8" cy="324.7" r="2.1"/><circle cx="237.3" cy="324.7" r="2.1"/><circle cx="249.7" cy="324.7" r="2.1"/><circle cx="262.2" cy="324.7" r="2.1"/><circle cx="274.7" cy="324.7" r="2.1"/><circle cx="287.2" cy="324.7" r="2.1"/><circle cx="299.7" cy="324.7" r="2.1"/><circle cx="312.2" cy="324.7" r="2.1"/><circle cx="324.7" cy="324.7" r="2.1"/><circle cx="337.1" cy="324.7" r="2.1"/><circle cx="349.6" cy="324.7" r="2.1"/><circle cx="362.1" cy="324.7" r="2.1"/><circle cx="374.6" cy="324.7" r="2.1"/><circle cx="387.1" cy="324.7" r="2.1"/><circle cx="399.6" cy="324.7" r="2.1"/><circle cx="412.1" cy="324.7" r="2.1"/><circle cx="424.6" cy="324.7" r="2.1"/><circle cx="437.0" cy="324.7" r="2.1"/><circle cx="449.5" cy="324.7" r="2.1"/><circle cx="462.0" cy="324.7" r="2.1"/><circle cx="124.9" cy="337.1" r="2.1"/><circle cx="137.4" cy="337.1" r="2.1"/><circle cx="237.3" cy="337.1" r="2.1"/><circle cx="249.7" cy="337.1" r="2.1"/><circle cx="262.2" cy="337.1" r="2.1"/><circle cx="274.7" cy="337.1" r="2.1"/><circle cx="287.2" cy="337.1" r="2.1"/><circle cx="299.7" cy="337.1" r="2.1"/><circle cx="312.2" cy="337.1" r="2.1"/><circle cx="324.7" cy="337.1" r="2.1"/><circle cx="337.1" cy="337.1" r="2.1"/><circle cx="349.6" cy="337.1" r="2.1"/><circle cx="362.1" cy="337.1" r="2.1"/><circle cx="374.6" cy="337.1" r="2.1"/><circle cx="387.1" cy="337.1" r="2.1"/><circle cx="399.6" cy="337.1" r="2.1"/><circle cx="412.1" cy="337.1" r="2.1"/><circle cx="424.6" cy="337.1" r="2.1"/><circle cx="437.0" cy="337.1" r="2.1"/><circle cx="449.5" cy="337.1" r="2.1"/><circle cx="462.0" cy="337.1" r="2.1"/><circle cx="249.7" cy="349.6" r="2.1"/><circle cx="262.2" cy="349.6" r="2.1"/><circle cx="274.7" cy="349.6" r="2.1"/><circle cx="287.2" cy="349.6" r="2.1"/><circle cx="299.7" cy="349.6" r="2.1"/><circle cx="312.2" cy="349.6" r="2.1"/><circle cx="324.7" cy="349.6" r="2.1"/><circle cx="337.1" cy="349.6" r="2.1"/><circle cx="349.6" cy="349.6" r="2.1"/><circle cx="362.1" cy="349.6" r="2.1"/><circle cx="374.6" cy="349.6" r="2.1"/><circle cx="387.1" cy="349.6" r="2.1"/><circle cx="399.6" cy="349.6" r="2.1"/><circle cx="412.1" cy="349.6" r="2.1"/><circle cx="424.6" cy="349.6" r="2.1"/><circle cx="437.0" cy="349.6" r="2.1"/><circle cx="449.5" cy="349.6" r="2.1"/><circle cx="249.7" cy="362.1" r="2.1"/><circle cx="262.2" cy="362.1" r="2.1"/><circle cx="274.7" cy="362.1" r="2.1"/><circle cx="287.2" cy="362.1" r="2.1"/><circle cx="299.7" cy="362.1" r="2.1"/><circle cx="312.2" cy="362.1" r="2.1"/><circle cx="324.7" cy="362.1" r="2.1"/><circle cx="337.1" cy="362.1" r="2.1"/><circle cx="349.6" cy="362.1" r="2.1"/><circle cx="362.1" cy="362.1" r="2.1"/><circle cx="374.6" cy="362.1" r="2.1"/><circle cx="387.1" cy="362.1" r="2.1"/><circle cx="412.1" cy="362.1" r="2.1"/><circle cx="424.6" cy="362.1" r="2.1"/><circle cx="262.2" cy="374.6" r="2.1"/><circle cx="274.7" cy="374.6" r="2.1"/><circle cx="287.2" cy="374.6" r="2.1"/><circle cx="299.7" cy="374.6" r="2.1"/><circle cx="312.2" cy="374.6" r="2.1"/><circle cx="324.7" cy="374.6" r="2.1"/><circle cx="337.1" cy="374.6" r="2.1"/><circle cx="349.6" cy="374.6" r="2.1"/><circle cx="362.1" cy="374.6" r="2.1"/><circle cx="374.6" cy="374.6" r="2.1"/><circle cx="387.1" cy="374.6" r="2.1"/><circle cx="399.6" cy="374.6" r="2.1"/><circle cx="262.2" cy="387.1" r="2.1"/><circle cx="274.7" cy="387.1" r="2.1"/><circle cx="287.2" cy="387.1" r="2.1"/><circle cx="299.7" cy="387.1" r="2.1"/><circle cx="312.2" cy="387.1" r="2.1"/><circle cx="324.7" cy="387.1" r="2.1"/><circle cx="337.1" cy="387.1" r="2.1"/><circle cx="349.6" cy="387.1" r="2.1"/><circle cx="362.1" cy="387.1" r="2.1"/><circle cx="374.6" cy="387.1" r="2.1"/><circle cx="274.7" cy="399.6" r="2.1"/><circle cx="287.2" cy="399.6" r="2.1"/><circle cx="299.7" cy="399.6" r="2.1"/><circle cx="312.2" cy="399.6" r="2.1"/><circle cx="324.7" cy="399.6" r="2.1"/><circle cx="337.1" cy="399.6" r="2.1"/><circle cx="349.6" cy="399.6" r="2.1"/><circle cx="362.1" cy="399.6" r="2.1"/><circle cx="374.6" cy="399.6" r="2.1"/><circle cx="287.2" cy="412.1" r="2.1"/><circle cx="299.7" cy="412.1" r="2.1"/><circle cx="312.2" cy="412.1" r="2.1"/><circle cx="324.7" cy="412.1" r="2.1"/><circle cx="337.1" cy="412.1" r="2.1"/><circle cx="349.6" cy="412.1" r="2.1"/><circle cx="362.1" cy="412.1" r="2.1"/><circle cx="287.2" cy="424.6" r="2.1"/><circle cx="299.7" cy="424.6" r="2.1"/><circle cx="312.2" cy="424.6" r="2.1"/><circle cx="324.7" cy="424.6" r="2.1"/><circle cx="337.1" cy="424.6" r="2.1"/><circle cx="349.6" cy="424.6" r="2.1"/><circle cx="287.2" cy="437.0" r="2.1"/><circle cx="299.7" cy="437.0" r="2.1"/><circle cx="312.2" cy="437.0" r="2.1"/><circle cx="324.7" cy="437.0" r="2.1"/><circle cx="337.1" cy="437.0" r="2.1"/><circle cx="349.6" cy="437.0" r="2.1"/><circle cx="362.1" cy="437.0" r="2.1"/><circle cx="299.7" cy="449.5" r="2.1"/><circle cx="312.2" cy="449.5" r="2.1"/><circle cx="324.7" cy="449.5" r="2.1"/><circle cx="337.1" cy="449.5" r="2.1"/><circle cx="349.6" cy="449.5" r="2.1"/><circle cx="362.1" cy="449.5" r="2.1"/><circle cx="299.7" cy="462.0" r="2.1"/><circle cx="312.2" cy="462.0" r="2.1"/><circle cx="324.7" cy="462.0" r="2.1"/><circle cx="337.1" cy="462.0" r="2.1"/><circle cx="349.6" cy="462.0" r="2.1"/><circle cx="362.1" cy="462.0" r="2.1"/><circle cx="324.7" cy="474.5" r="2.1"/><circle cx="337.1" cy="474.5" r="2.1"/><circle cx="349.6" cy="474.5" r="2.1"/><circle cx="362.1" cy="474.5" r="2.1"/><circle cx="362.1" cy="487.0" r="2.1"/></g><g class="city"><circle class="pulse" cx="446.9" cy="311.8" r="19.3"/><circle class="core" cx="446.9" cy="311.8" r="5"/><text x="460.9" y="315.8" text-anchor="start"><tspan class="n">587</tspan><tspan x="460.9" dy="15">Houston</tspan></text></g><g class="city"><circle class="pulse" cx="384.3" cy="171.2" r="21.2"/><circle class="core" cx="384.3" cy="171.2" r="5"/><text x="398.3" y="167.2" text-anchor="start"><tspan class="n">760</tspan><tspan x="398.3" dy="15">Dallas-Fort Worth</tspan></text></g><g class="city"><circle class="pulse" cx="353.0" cy="288.2" r="15.2"/><circle class="core" cx="353.0" cy="288.2" r="5"/><text x="367.0" y="278.2" text-anchor="start"><tspan class="n">277</tspan><tspan x="367.0" dy="15">Austin</tspan></text></g><g class="city"><circle class="pulse" cx="323.2" cy="327.5" r="13.8"/><circle class="core" cx="323.2" cy="327.5" r="5"/><text x="309.2" y="337.5" text-anchor="end"><tspan class="n">202</tspan><tspan x="309.2" dy="15">San Antonio</tspan></text></g></svg></div>
-      <div class="card c-feed"><h3>Recent creatives</h3><p>First appearance of the earliest ad we found for each business. Campaign start dates are unknown.</p><div class="feedbox" tabindex="0" role="region" aria-label="Recent creatives by trade and city"><ul class="feed"><li><span class="dot"></span><div><b>Dental practice</b><span>Richardson, TX</span></div><em>First shown 14 Dec</em></li><li><span class="dot"></span><div><b>HVAC business</b><span>Austin, TX</span></div><em>First shown 10 Dec</em></li><li><span class="dot"></span><div><b>Plumbing business</b><span>Round Rock, TX</span></div><em>First shown 10 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 10 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Arlington, TX</span></div><em>First shown 9 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Grapevine, TX</span></div><em>First shown 8 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Garland, TX</span></div><em>First shown 8 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Dental practice</b><span>Houston, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Spring, TX</span></div><em>First shown 3 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Dallas, TX</span></div><em>First shown 2 Dec</em></li><li><span class="dot"></span><div><b>Roofing business</b><span>Pasadena, TX</span></div><em>First shown 2 Dec</em></li><li><span class="dot"></span><div><b>HVAC business</b><span>San Antonio, TX</span></div><em>First shown 2 Dec</em></li></ul></div></div>
-      <div class="card c-gaps"><h3>Mobile homepage checks</h3><p>Selected sites, Dec 15–16. US data center, phone-sized browser.</p><div class="gap"><div class="gap-top"><span>Over 5 MiB · 1,191 measured</span><b>26%</b></div><div class="meter"><i style="width:26%"></i></div></div><div class="gap"><div class="gap-top"><span>10+ seconds · 1,193 measured</span><b>31%</b></div><div class="meter"><i style="width:31%"></i></div></div></div>
-      <div class="card c-acct"><h3>Listed business contacts</h3><p>Coverage across the December 15 list.</p><div class="stack"><i style="flex:452;background:#5b8cff" title="Phone and email: 452"></i><i style="flex:1333;background:#7dd3fc" title="Phone only: 1333"></i><i style="flex:5;background:#a78bfa" title="Email only: 5"></i><i style="flex:36;background:#34d399" title="Neither listed: 36"></i></div><ul class="legend"><li><span style="background:#5b8cff"></span>Phone and email<b>452</b></li><li><span style="background:#7dd3fc"></span>Phone only<b>1,333</b></li><li><span style="background:#a78bfa"></span>Email only<b>5</b></li><li><span style="background:#34d399"></span>Neither listed<b>36</b></li></ul></div>
-      <div class="card c-trade"><h3>By trade</h3><p>Advertisers in the four Texas metros.</p><div class="tr"><span>HVAC</span><div class="tbar"><i style="width:15%"></i></div><b>191</b></div><div class="tr"><span>Plumbing</span><div class="tbar"><i style="width:13%"></i></div><b>161</b></div><div class="tr"><span>Roofing</span><div class="tbar"><i style="width:15%"></i></div><b>187</b></div><div class="tr"><span>Dental</span><div class="tbar"><i style="width:100%"></i></div><b>1,287</b></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec light" id="market">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Advertisers by metro and trade</h2>
-      <p>Select a market to prepare a sample request. Darker cells show a larger share with Google ads in the December 15 study.</p>
-    </div>
-    <div class="hg"><div class="hg-h"></div><div class="hg-h">HVAC</div><div class="hg-h">Plumbing</div><div class="hg-h">Roofing</div><div class="hg-h">Dental</div><div class="hg-m">Dallas-Fort Worth</div><a class="hg-c" href="#explore" data-metro="dfw" data-trade="hvac" aria-label="Dallas-Fort Worth HVAC, 76 advertisers, 274 checked. Prepare request" style="--a:0.94"><b>76</b><span>of 274 checked</span><span class="hg-ct">50 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="dfw" data-trade="plumbing" aria-label="Dallas-Fort Worth Plumbing, 74 advertisers, 386 checked. Prepare request" style="--a:0.23"><b>74</b><span>of 386 checked</span><span class="hg-ct">53 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="dfw" data-trade="roofing" aria-label="Dallas-Fort Worth Roofing, 86 advertisers, 635 checked. Prepare request" style="--a:0.20"><b>86</b><span>of 635 checked</span><span class="hg-ct">49 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="dfw" data-trade="dental" aria-label="Dallas-Fort Worth Dental, 524 advertisers, 1677 checked. Prepare request" style="--a:0.96"><b>524</b><span>of 1,677 checked</span><span class="hg-ct">299 without detected call tracking</span></a><div class="hg-m">Houston</div><a class="hg-c" href="#explore" data-metro="houston" data-trade="hvac" aria-label="Houston HVAC, 53 advertisers, 263 checked. Prepare request" style="--a:0.23"><b>53</b><span>of 263 checked</span><span class="hg-ct">27 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="houston" data-trade="plumbing" aria-label="Houston Plumbing, 49 advertisers, 403 checked. Prepare request" style="--a:0.19"><b>49</b><span>of 403 checked</span><span class="hg-ct">28 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="houston" data-trade="roofing" aria-label="Houston Roofing, 46 advertisers, 344 checked. Prepare request" style="--a:0.20"><b>46</b><span>of 344 checked</span><span class="hg-ct">32 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="houston" data-trade="dental" aria-label="Houston Dental, 439 advertisers, 1314 checked. Prepare request" style="--a:0.97"><b>439</b><span>of 1,314 checked</span><span class="hg-ct">262 without detected call tracking</span></a><div class="hg-m">Austin</div><a class="hg-c" href="#explore" data-metro="austin" data-trade="hvac" aria-label="Austin HVAC, 35 advertisers, 97 checked. Prepare request" style="--a:0.98"><b>35</b><span>of 97 checked</span><span class="hg-ct">25 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="austin" data-trade="plumbing" aria-label="Austin Plumbing, 18 advertisers, 72 checked. Prepare request" style="--a:0.93"><b>18</b><span>of 72 checked</span><span class="hg-ct">11 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="austin" data-trade="roofing" aria-label="Austin Roofing, 30 advertisers, 135 checked. Prepare request" style="--a:0.25"><b>30</b><span>of 135 checked</span><span class="hg-ct">17 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="austin" data-trade="dental" aria-label="Austin Dental, 194 advertisers, 470 checked. Prepare request" style="--a:1.00"><b>194</b><span>of 470 checked</span><span class="hg-ct">110 without detected call tracking</span></a><div class="hg-m">San Antonio</div><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="hvac" aria-label="San Antonio HVAC, 27 advertisers, 80 checked. Prepare request" style="--a:0.97"><b>27</b><span>of 80 checked</span><span class="hg-ct">15 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="plumbing" aria-label="San Antonio Plumbing, 20 advertisers, 84 checked. Prepare request" style="--a:0.92"><b>20</b><span>of 84 checked</span><span class="hg-ct">13 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="roofing" aria-label="San Antonio Roofing, 25 advertisers, 117 checked. Prepare request" style="--a:0.24"><b>25</b><span>of 117 checked</span><span class="hg-ct">16 without detected call tracking</span></a><a class="hg-c" href="#explore" data-metro="san_antonio" data-trade="dental" aria-label="San Antonio Dental, 130 advertisers, 401 checked. Prepare request" style="--a:0.96"><b>130</b><span>of 401 checked</span><span class="hg-ct">70 without detected call tracking</span></a></div>
-    <p class="hg-note">Metro totals describe the study sample. Individual cities, ZIPs and specialties may have fewer matches.</p>
-  </div>
-</section>
-
-<section class="sec light" style="padding-top:24px">
-  <div class="wrap">
-    <div class="sec-head"><h2>How it works</h2><p>From a directory entry to an evidence brief.</p></div>
-    <ol class="steps">
-      <li><h3>We find the businesses</h3><p>Businesses in your trade and metro that list a website in an open business directory.</p></li>
-      <li><h3>We check ads and websites</h3><p>We check Google’s public ad library and look for call tracking. Selected homepages also get a mobile screenshot and timing check.</p></li>
-      <li><h3>We review sample matches</h3><p>We check the ad and mobile homepage separately and suggest a question based on what we saw.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="sec" id="faq" style="padding-top:40px">
-  <div class="wrap">
-    <div class="faq">
-      <h2 style="text-align:center;margin-bottom:30px">Questions</h2>
-      <details><summary>Where does the data come from?</summary><p>Google’s Ads Transparency Center and public business websites. We use business locations to match territories. Ad targeting, spend, campaign management and the final landing page are unverified.</p></details>
-      <details><summary>Which cities and trades do you cover?</summary><p>Houston, Dallas-Fort Worth, Austin and San Antonio for HVAC, plumbing, roofing and dental. Ask about other locations and trades when you request a sample.</p></details>
-      <details><summary>How accurate is "no call tracking found"?</summary><p>We look for common call tracking tools in page code and accessible Tag Manager containers. Some tracking doesn't show on the page, such as Google's own forwarding numbers, so a missing signal is inconclusive. </p></details>
-      <details><summary>Do you include personal contact details?</summary><p>No. We include the business name and website. Some directory listings include a phone or business email. Contact details vary by market.</p></details>
-      <details><summary>What comes with a free sample?</summary><p>Up to three examples in the area you request, subject to coverage. Each includes dated ad evidence, a mobile homepage observation and a question you can use. We never need a client list to prepare a sample.</p></details>
-    </div>
-  </div>
-</section>
-
-<div class="wrap">
-  <div class="cta">
-    <h2>Which area should we check?</h2>
-    <p>Ask about a city, ZIP or specialty. We’ll confirm coverage before preparing a sample.</p>
-    <a class="btn btn-p" href="#explore">Choose a territory</a>
-  </div>
-</div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>Local Ad Watch, <a href="mailto:mo@localadwatch.app">mo@localadwatch.app</a></span>
-    <span>December 15 snapshot from Google’s ad library and 6,752 business websites. Not affiliated with Google.</span>
-  </div>
-</footer>
-
-<script>
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) return;
-  const fmt = n => n.toLocaleString('en-US');
-  const co = new IntersectionObserver((es) => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target, end = +el.dataset.count, t0 = performance.now(), d = 1400;
-    const tick = t => { const p = Math.min(1, (t - t0) / d); el.textContent = fmt(Math.round(end * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(tick); };
-    requestAnimationFrame(tick); co.unobserve(el);
-  }), { threshold: .6 });
-  document.querySelectorAll('[data-count]').forEach(el => co.observe(el));
-})();
-</script>
-</body>
-</html>
+</script></body></html>
