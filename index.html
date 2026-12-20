@@ -214,6 +214,9 @@ th:first-child{overflow-wrap:anywhere}.feed span:not(.dot){display:block;margin:
 'use strict';
 const el=id=>document.getElementById(id);
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Chicago'}).format(new Date());
+// Dated examples keep their own code. A shared link to one that is not shown today says so instead of opening another.
+const scheduled={'dental-bedford':['Bedford dental','2026-12-16','2026-12-27'],'dental-desoto':['DeSoto dental','2026-12-28','9999-12-31']};
+const holiday=today>=scheduled['dental-bedford'][1]&&today<=scheduled['dental-bedford'][2];
 const notes={
  roofing:[
  ['Austin','austin',el('exAd').textContent,el('exHome').textContent,el('exAsk').textContent],
@@ -229,7 +232,7 @@ const notes={
  ['Hutto','austin','A Hutto plumber advertised 24-hour help with leaks and water heaters.','The first screen offered a call or a scheduled consultation.','If a customer with an active leak schedules a consultation, how do you flag it for urgent attention?']],
  dental:[
  ['Murphy','dfw','A dental office offered a $90 limited emergency exam and X-rays.','The chat window offered help with emergencies and finding an appointment.','When a patient asks about the $90 exam in chat, how quickly can your team confirm a slot?'],
- today>='2026-12-16' && today<='2026-12-27'?
+ holiday?
  ['Bedford','dfw','The ad offered a $150 new-patient visit.','The homepage showed a December 19–27 closure alongside a booking button.','How will you handle requests for the $150 offer while the office is closed?']:
  ['DeSoto','dfw','A new-patient exam and X-rays were advertised at $89.','The homepage emphasized transparent pricing and showed Book and Call options.','What do callers want to know about the $89 package before choosing a time?'],
  ['Cypress','houston','The ad offered same-day visits for patients in pain.','The homepage showed Book Online and a $500 orthodontic down payment.','Can a patient in pain go straight to urgent scheduling without going through orthodontic offers?']]
@@ -267,7 +270,7 @@ const angles={
  roofing:['Quotes to inspections','Commercial inquiries','Financing inquiries'],
  hvac:['Quote attribution','Repair discounts','Chat routing'],
  plumbing:['Diagnostic charges','Discount redemption','Emergency dispatch'],
- dental:['Urgent scheduling',today>='2026-12-16'&&today<='2026-12-27'?'Holiday coverage':'New patient pricing','Same-day visits']
+ dental:['Urgent scheduling',holiday?'Holiday coverage':'New patient pricing','Same-day visits']
 };
 let current;
 el('csv').onclick=()=>{
@@ -324,10 +327,16 @@ el('copy').onclick=async()=>{
 };
 const code=new URLSearchParams(location.search).get('brief');
 show('roofing',0,true);
-for(const [t,rows] of Object.entries(notes)){
- const i=rows.findIndex(([town])=>t+'-'+slug(town)===code);
- if(i>=0)show(t,i,true);
- else if(t==='dental' && (code==='dental-bedford'||code==='dental-desoto')) show(t,0,true);
+if(code!==null){
+ const hit=Object.entries(notes).map(([t,rows])=>[t,rows.findIndex(([town])=>t+'-'+slug(town)===code)]).find(([,i])=>i>=0);
+ if(hit)show(hit[0],hit[1],true);
+ else{
+  const when=Object.prototype.hasOwnProperty.call(scheduled,code)?scheduled[code]:null;
+  const fmtDay=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'});
+  el('notice').textContent=!when?'That shared example link was not found. Showing the first example instead.':
+   today<when[1]?'The '+when[0]+' example starts on '+fmtDay(when[1])+'. Showing the first example instead.':
+   'The '+when[0]+' example was shown until '+fmtDay(when[2])+' and is no longer available. Showing the first example instead.';
+ }
 }
 })();
 </script></body></html>
